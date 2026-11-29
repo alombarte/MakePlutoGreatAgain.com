@@ -1,0 +1,114 @@
+name: Bug report
+description: Something in the game doesn't work as it should.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The more precise you are, the faster it gets fixed.
+        Ideas and opinions are very welcome too, but please send them through the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe what you saw.
+      placeholder: I placed a heater next to the quarry, but the workers still froze.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+      placeholder: The workers near the heater should stay warm.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      description: The steps that lead to the bug, as exact as you can. Does it happen every time, or only sometimes?
+      placeholder: |
+        1. Start a new game on Normal
+        2. Build a quarry and a heater next to it
+        3. Wait until the night
+        Happens every time.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Paste a screenshot here with Ctrl+V (Cmd+V on a Mac), or drag a file in. If you can't, describe what was on screen.
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: It's at the bottom of the main menu ("Version …").
+      placeholder: "0.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: os-details
+    attributes:
+      label: OS version and computer
+      description: For example "Windows 11, laptop with Intel graphics" or "macOS 15, MacBook Air M2".
+  - type: dropdown
+    id: posting
+    attributes:
+      label: Posting
+      description: Where you were playing.
+      options:
+        - Burney
+        - Wright Mons
+        - Tartarus
+        - Elliot
+        - al-Idrisi
+        - Random
+        - Tutorial
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options:
+        - Easy
+        - Normal
+        - Hard
+  - type: input
+    id: progress
+    attributes:
+      label: How far in?
+      description: Roughly which day or shift.
+      placeholder: Day 4
+  - type: dropdown
+    id: decree
+    attributes:
+      label: Had a decree just arrived?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+  - type: textarea
+    id: files
+    attributes:
+      label: Log and save file (optional, but very useful)
+      description: |
+        The game keeps a log and your saves in this folder:
+        - Windows: `%APPDATA%\Godot\app_userdata\Make Pluto Great Again`
+        - macOS: `~/Library/Application Support/Godot/app_userdata/Make Pluto Great Again`
+        - Linux: `~/.local/share/godot/app_userdata/Make Pluto Great Again`
+
+        Attach `logs/godot.log`. A save file lets me load your exact game: put `saves/autosave.sav` (or `manual.sav`) in a `.zip` and drag it here.
+        The autosave is overwritten at every dawn, so copy it right after the bug happens.
