@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Make Pluto Great Again – a satirical colony-building game</title>
-<meta name="description" content="A satirical colony-building game. Pluto was demoted by 400 astronomers in 2006. Now the Leader wants it back. A colony-logistics game of absurd decrees and fudged numbers. Coming soon to Windows, Linux and macOS.">
+<meta name="description" content="A satirical colony-building game. Pluto was demoted by 400 astronomers in 2006. Now the Leader wants it back. A colony-logistics game of absurd decrees and fudged numbers. Download version 0.2 for Windows, Linux and macOS.">
 <meta property="og:title" content="Make Pluto Great Again">
-<meta property="og:description" content="A satirical colony-building game. Build the colony. Survive the decrees. Become a planet again. Coming soon to Windows, Linux and macOS.">
+<meta property="og:description" content="A satirical colony-building game. Build the colony. Survive the decrees. Become a planet again. Download version 0.2 for Windows, Linux and macOS.">
 <meta property="og:image" content="https://makeplutogreatagain.com/img/og.jpg">
 <meta property="og:type" content="website">
 <meta property="og:image:width" content="1200">
@@ -113,6 +113,8 @@
     color: var(--red);
     box-shadow: 0 10px 24px rgba(0,0,0,.35);
   }
+  a.stamp { text-decoration: none; display: block; }
+  a.stamp:hover { transform: rotate(-4deg) scale(1.03); }
   .stamp .sub { font: 700 .95rem/1.2 var(--text); color: #93282f; }
   .stamp .main { font-size: clamp(2.4rem, 5vw, 3.2rem); margin: .15rem 0 .3rem; color: var(--red); }
   .stamp .os { font: 700 1rem/1.2 var(--text); color: var(--kit-ink); }
@@ -257,6 +259,7 @@
   .platform .arch { font: 700 .9rem/1.3 var(--text); color: var(--grey); margin: 0 0 1rem; }
   .platform ol { margin: 0 0 1rem; padding-left: 1.3rem; font-size: 1.02rem; }
   .platform li { margin-bottom: .5rem; }
+  .platform .cta { margin-top: auto; align-self: flex-start; }
   .platform .soon { margin-top: auto; align-self: flex-start; font: 700 .95rem/1 var(--text); color: var(--kit-cream); background: var(--red-dark); border: 2px solid var(--gold); padding: .55rem .8rem; }
   .platform .note { font-size: .98rem; color: var(--cream); border-left: 3px solid var(--red); padding-left: .8rem; }
   code, pre { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: .88rem; }
@@ -325,12 +328,12 @@
       </ul>
     </div>
     <div class="side">
-      <div class="stamp">
+      <a class="stamp" href="#download">
         <div class="sub">Download</div>
-        <div class="main t">Coming soon</div>
+        <div class="main t">Version 0.2</div>
         <div class="os">Windows, Linux and macOS</div>
-      </div>
-      <p class="notify"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform">Tell me when it's out</a></p>
+      </a>
+      <p class="notify"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform">Tell me about new versions</a></p>
       <p class="early">The game is in development. Early development. Sooooooooooo early that Pluto is still a planet.</p>
     </div>
   </div>
@@ -454,8 +457,8 @@
   <section id="download" aria-labelledby="dl-h">
     <div class="wrap">
       <h2 class="t" id="dl-h">Download and install</h2>
-      <div class="measure"><p>Not out yet. When it is, the downloads will be here. Until then, this is how installing it will work.</p>
-        <p><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform">Tell me when it's out</a></p></div>
+      <div class="measure"><p>Version 0.2 is out. It's early, but you can play it. <a href="https://github.com/alombarte/MakePlutoGreatAgain.com/releases/latest">What's new</a>.</p>
+        <p>Want to hear about new versions? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform">Leave your email</a>.</p></div>
       <div class="platforms">
         <div class="platform panel">
           <h3 class="t">Windows</h3>
@@ -465,7 +468,7 @@
             <li>Run <code>MakePlutoGreatAgain.exe</code>.</li>
           </ol>
           <p class="note">If Windows says "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</p>
-          <span class="soon">Coming soon</span>
+          <a class="cta" href="https://github.com/alombarte/MakePlutoGreatAgain.com/releases/download/v0.2/MakePlutoGreatAgain-v0.2-windows.zip">Download</a>
         </div>
         <div class="platform panel">
           <h3 class="t">macOS</h3>
@@ -476,7 +479,7 @@
               <pre><code>xattr -dr com.apple.quarantine "/Applications/Make Pluto Great Again.app"</code></pre></li>
             <li>Open it as usual.</li>
           </ol>
-          <span class="soon">Coming soon</span>
+          <a class="cta" href="https://github.com/alombarte/MakePlutoGreatAgain.com/releases/download/v0.2/MakePlutoGreatAgain-v0.2-macos.zip">Download</a>
         </div>
         <div class="platform panel">
           <h3 class="t">Linux</h3>
@@ -487,7 +490,7 @@
 chmod +x MakePlutoGreatAgain.x86_64
 ./MakePlutoGreatAgain.x86_64</code></pre></li>
           </ol>
-          <span class="soon">Coming soon</span>
+          <a class="cta" href="https://github.com/alombarte/MakePlutoGreatAgain.com/releases/download/v0.2/MakePlutoGreatAgain-v0.2-linux.tar.gz">Download</a>
         </div>
       </div>
       <div class="measure after-dl">
@@ -501,8 +504,8 @@ chmod +x MakePlutoGreatAgain.x86_64
     <div class="wrap"><div class="measure">
       <h2 class="t" id="faq-h">FAQ</h2>
       <details>
-        <summary>When can I play it?</summary>
-        <p>When it's ready. It's early. Very early. Come back soon.</p>
+        <summary>Is it finished?</summary>
+        <p>No. It's early. Very early. Expect bugs, rough edges and missing pieces, and tell me about them.</p>
       </details>
       <details>
         <summary>Why do Windows and macOS warn me about it?</summary>
@@ -548,7 +551,7 @@ chmod +x MakePlutoGreatAgain.x86_64
 
 <footer>
   <div class="wrap">
-    <p>Make Pluto Great Again is a game in development.<br>Download coming soon for Windows, Linux and macOS.</p>
+    <p>Make Pluto Great Again is a game in development.<br>Version 0.2 for Windows, Linux and macOS.</p>
     <p class="last">A work of satire. Any resemblance to a planet is under review.</p>
   </div>
 </footer>
