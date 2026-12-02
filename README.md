@@ -33,7 +33,7 @@ The game tells you when a new version is out.
 ## Feedback and bugs
 
 - Found a bug? [Open an issue](https://github.com/alombarte/MakePlutoGreatAgain.com/issues/new?template=bug_report.yml). The template asks for what's needed to reproduce it.
-- Ideas, opinions, or anything else: [send feedback](https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform). The same form lets you sign up to hear about new versions.
+- Ideas, opinions, or anything else: [send feedback](https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform).
 
 ## About this repository
 
