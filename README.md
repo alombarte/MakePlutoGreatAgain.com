@@ -1,6 +1,6 @@
 # Make Pluto Great Again
 
-![Make Pluto Great Again](assets/key-art.png)
+![Make Pluto Great Again](assets/key-art.jpg)
 
 A satirical colony builder set on Pluto. You're a civil servant at the Department of Orbital Hygiene. You place the buildings and the colony runs itself, until the Leader sends a decree. Your goal is to make Pluto heavy enough to be a planet again without letting your colony freeze to death.
 
