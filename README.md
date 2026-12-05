@@ -38,5 +38,3 @@ The game tells you when a new version is out.
 ## About this repository
 
 The game's source code isn't public. This repository holds the website, which is deployed to GitHub Pages from `site/`, and the game's releases and issue tracker.
-
-Made by Albert Lombarte. Illustrations by Noemí Mauri.
