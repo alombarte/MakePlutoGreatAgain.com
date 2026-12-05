@@ -84,10 +84,6 @@
   .panel { background: rgba(11, 12, 16, .94); border: 3px solid var(--gold); }
 
   /* Star divider */
-  .star-rule { display: flex; align-items: center; gap: 14px; color: var(--gold); margin: 1.4rem 0; }
-  .star-rule::before, .star-rule::after { content: ""; flex: 1; height: 3px; background: linear-gradient(90deg, transparent, var(--gold)); }
-  .star-rule::after { background: linear-gradient(90deg, var(--gold), transparent); }
-  .star-rule svg { width: 26px; height: 26px; flex: none; }
 
   /* Hero */
   .hero { background: var(--ink); border-bottom: 3px solid var(--gold); }
@@ -162,76 +158,13 @@
   .rules li.fail .v { color: #ff8a7a; }
   .rigged { font: italic 400 1.25rem/1.5 var(--text); color: #ff8a7a; }
 
-  /* Decree window (decree kit) */
-  .decree-intro { margin-bottom: 2.5rem; }
-  .decree {
-    max-width: 62rem; margin: 0 auto;
-    background: var(--red);
-    border: 3px solid var(--gold);
-    padding: 10px;
-    box-shadow: 0 30px 60px -20px #000;
-  }
-  .plate {
-    position: relative;
-    background: linear-gradient(180deg, #c33a44, var(--red) 55%, #9e2832);
-    border-block: 3px solid var(--gold);
-    text-align: center;
-    padding: 1.4rem 1rem 1.2rem;
-  }
-  .plate .emblem { width: 64px; height: 64px; margin: 0 auto .5rem; display: block; }
-  .plate h3 { font-size: clamp(2rem, 5vw, 3rem); margin: 0; }
-  .parchment {
-    background: radial-gradient(ellipse at 50% 40%, #f6ead0, #ecdcb8 70%, #e0cc9f);
-    color: var(--kit-ink);
-    border: 3px solid var(--gold);
-    border-top: 0;
-    padding: clamp(1.2rem, 3.5vw, 2rem) clamp(1.2rem, 3.5vw, 2.2rem);
-    font-size: 1.1rem;
-  }
-  .meta { font: 700 .82rem/1.3 var(--text); color: var(--kit-red); text-transform: uppercase; letter-spacing: .02em; margin-bottom: .6rem; }
-  .quote { font-style: italic; color: var(--kit-red); font-size: 1.15rem; margin: 0; }
-  .signed { font: 400 .85rem/1.3 var(--text); color: var(--ink-soft); margin-top: .3rem; }
-  .parchment .star-rule::before, .parchment .star-rule::after { height: 2px; }
-  .choices { display: grid; gap: 1.2rem; grid-template-columns: 1fr; }
-  @media (min-width: 760px) { .choices { grid-template-columns: repeat(3, 1fr); } }
-  .choice button {
-    width: 100%;
-    font: 700 1.2rem/1 var(--text);
-    color: var(--kit-cream);
-    text-shadow: 0 1px 0 var(--outline), 0 0 2px var(--outline);
-    background: linear-gradient(180deg, #c63a45, var(--red) 50%, #8f222c);
-    border: 3px solid var(--gold);
-    box-shadow: inset 0 0 0 2px var(--red-dark);
-    padding: .75rem 1rem .8rem;
-    cursor: pointer;
-  }
-  .choice button:hover { filter: brightness(1.12); }
-  .choice button:active { filter: brightness(.85); }
-  .choice[data-c="paper"] button, .choice[data-c="refuse"] button { background: linear-gradient(180deg, #a63a43, #8a2a33 50%, #6e1a22); }
-  .choice .head { font-weight: 700; color: var(--kit-red); margin: .5rem 0 .2rem; font-size: 1rem; }
-  .choice .body { font-size: 1rem; line-height: 1.45; margin: 0; }
-  .outcome { font-size: 1.15rem; margin: 0 0 1rem; }
-  .next {
-    font: 700 1.1rem/1 var(--text); color: var(--kit-cream);
-    background: linear-gradient(180deg, #a63a43, #6e1a22); border: 3px solid var(--gold);
-    padding: .7rem 1.2rem; cursor: pointer;
-  }
-  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; margin-top: 1.2rem; font-style: italic; font-size: .92rem; color: var(--ink-soft); }
-
-  /* Ledger: ink track with gold border, coloured fill (HSlider) */
-  .ledger { margin: 2.5rem auto 0; max-width: 62rem; padding: 1.4rem 1.6rem; }
-  .ledger h3 { margin-bottom: .8rem; }
-  .meters { display: grid; gap: .9rem 2.5rem; grid-template-columns: 1fr; }
-  @media (min-width: 700px) { .meters { grid-template-columns: 1fr 1fr; } }
-  .meter .lab { display: flex; justify-content: space-between; font: 700 1rem/1.2 var(--text); }
-  .meter .lab span:last-child { color: var(--gold); }
-  .meter .bar { height: 14px; background: var(--ink); border: 2px solid var(--gold); margin-top: .35rem; position: relative; overflow: hidden; }
-  .meter .fill { position: absolute; inset: 0 auto 0 0; width: 50%; transition: width .5s ease; }
-  .meter.official .fill { background: var(--gold); }
-  .meter.real .fill { background: #9fd3f0; }
-  .meter.loyalty .fill { background: var(--red); }
-  .meter.warmth .fill { background: #ffcf5a; }
-  .gap-note { font-size: 1rem; color: var(--grey); margin: 1rem 0 0; }
+  /* Screenshots */
+  .shots { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 20px; grid-template-columns: 1fr; }
+  @media (min-width: 760px) { .shots { grid-template-columns: 1fr 1fr; } .shots li:first-child { grid-column: 1 / -1; } }
+  .shots figure { margin: 0; }
+  .shots a { display: block; border: 3px solid var(--gold); background: var(--ink); }
+  .shots img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .shots figcaption { margin-top: .6rem; font-size: 1rem; line-height: 1.45; }
 
   /* Features */
   .features ul { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 16px; grid-template-columns: 1fr; }
@@ -310,19 +243,10 @@
   .changelog li { margin: .35rem 0; line-height: 1.5; }
   .changelog .all { font-size: .95rem; }
 
-  @media (prefers-reduced-motion: reduce) { .meter .fill { transition: none; } html { scroll-behavior: auto; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.6l-6.6 3.9 1.7-7.4-5.6-5 7.4-.7z" fill="#d4af37" stroke="#6e1a22" stroke-width="1"/></symbol>
-  <symbol id="emblem" viewBox="0 0 64 64">
-    <circle cx="32" cy="30" r="13" fill="#d4af37" stroke="#6e1a22" stroke-width="1.5"/>
-    <ellipse cx="32" cy="30" rx="26" ry="7.5" fill="none" stroke="#d4af37" stroke-width="3.5" transform="rotate(-16 32 30)"/>
-    <path d="M32 47l2.2 4.6 5 .5-3.8 3.4 1.1 5-4.5-2.6-4.5 2.6 1.1-5-3.8-3.4 5-.5z" fill="#d4af37"/>
-  </symbol>
-</svg>
 
 <nav class="topbar" aria-label="Sections">
   <div class="wrap">
@@ -330,6 +254,7 @@
     <ul>
       <li><a href="#game">The game</a></li>
       <li><a href="#how">How to play</a></li>
+      <li><a href="#screenshots">Screenshots</a></li>
       <li><a href="#download">Download</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#about">About</a></li>
@@ -427,50 +352,32 @@
     </div>
   </section>
 
-  <section class="decree-sec" aria-labelledby="decree-h">
+  <section id="screenshots" class="screens" aria-labelledby="shots-h">
     <div class="wrap">
-      <div class="decree-intro">
-        <h2 class="t" id="decree-h">They voted. We counted. Again.</h2>
-        <div class="measure">
-          <p>This is what a decree looks like. Try one, and keep an eye on the ledger.</p>
-        </div>
-      </div>
-
-      <article class="decree" aria-labelledby="d-order">
-        <div class="plate">
-          <svg class="emblem" aria-hidden="true"><use href="#emblem"/></svg>
-          <h3 class="t outlined" id="d-order"></h3>
-        </div>
-        <div class="parchment">
-          <div class="meta" id="d-meta"></div>
-          <p id="d-text"></p>
-          <p class="quote" id="d-quote"></p>
-          <div class="signed">The Great Gravitas, Leader of the Plutonian people</div>
-          <div class="star-rule" aria-hidden="true"><svg><use href="#star"/></svg></div>
-
-          <div class="choices" id="choices">
-            <div class="choice" data-c="obey"><button>Obey</button><p class="head" id="h-obey"></p><p class="body" id="b-obey"></p></div>
-            <div class="choice" data-c="paper"><button>Obey on paper</button><p class="head">The report says yes. Reality says no.</p><p class="body" id="b-paper"></p></div>
-            <div class="choice" data-c="refuse"><button>Refuse</button><p class="head">The colony is spared. The Leader remembers.</p><p class="body" id="b-refuse"></p></div>
-          </div>
-          <div id="after" hidden>
-            <p class="outcome" id="outcome"></p>
-            <button class="next" id="next">Next decree</button>
-          </div>
-          <div class="foot"><span>The colony waits while you read.</span><span id="d-num"></span></div>
-        </div>
-      </article>
-
-      <div class="ledger panel" aria-live="polite">
-        <h3 class="t">Ministry ledger</h3>
-        <div class="meters">
-          <div class="meter official"><div class="lab"><span>Official mass</span><span id="v-official">50%</span></div><div class="bar"><div class="fill" id="f-official"></div></div></div>
-          <div class="meter real"><div class="lab"><span>Real mass</span><span id="v-real">50%</span></div><div class="bar"><div class="fill" id="f-real"></div></div></div>
-          <div class="meter loyalty"><div class="lab"><span>Loyalty</span><span id="v-loyalty">50%</span></div><div class="bar"><div class="fill" id="f-loyalty"></div></div></div>
-          <div class="meter warmth"><div class="lab"><span>Colonists kept warm</span><span id="v-warmth">50%</span></div><div class="bar"><div class="fill" id="f-warmth"></div></div></div>
-        </div>
-        <p class="gap-note" id="gap"></p>
-      </div>
+      <h2 class="t" id="shots-h">Official photographs</h2>
+      <div class="measure"><p>Approved by the Ministry. Taken in version 0.5.2.</p></div>
+      <ul class="shots">
+        <li><figure>
+          <a href="img/shots/colony.jpg"><picture><source srcset="img/shots/colony.webp" type="image/webp"><img src="img/shots/colony.jpg" width="1600" height="900" loading="lazy" alt="A colony on Pluto: ice hab domes, heaters, ice quarries, the domed Ministry and colonists in space suits carrying ice blocks."></picture></a>
+          <figcaption>Hab domes, heaters, ice quarries and the Ministry. You place the buildings; the colonists carry the ice on their own.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="img/shots/visit.jpg"><picture><source srcset="img/shots/visit.webp" type="image/webp"><img src="img/shots/visit.jpg" width="1600" height="900" loading="lazy" alt="The colony with the Leader's route marked as a red carpet and red rings around the ice quarries he would see."></picture></a>
+          <figcaption>The Leader is visiting. His route is on the map, and everything he shouldn't see is ringed in red.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="img/shots/cruise.jpg"><picture><source srcset="img/shots/cruise.webp" type="image/webp"><img src="img/shots/cruise.jpg" width="1600" height="900" loading="lazy" alt="A crowd of tourists in colourful space suits fills the colony around a landed cruise ship."></picture></a>
+          <figcaption>A tourist cruise lands. They photograph everything, and a frozen tourist means one star.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="img/shots/solar.jpg"><picture><source srcset="img/shots/solar.webp" type="image/webp"><img src="img/shots/solar.jpg" width="1600" height="900" loading="lazy" alt="The Solar System chart: the planets' orbits with a vote badge on each planet, and Pluto's file on a parchment card."></picture></a>
+          <figcaption>The Solar System chart: how every planet would vote on Pluto if the Envious Tribunal met today.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="img/shots/ledger.jpg"><picture><source srcset="img/shots/ledger.webp" type="image/webp"><img src="img/shots/ledger.jpg" width="1600" height="900" loading="lazy" alt="The ledger's Plan tab: a chart of official mass against real mass, the player's career and the Tribunal's checklist."></picture></a>
+          <figcaption>The ledger: the official mass, the real one, and what the Tribunal will check.</figcaption>
+        </figure></li>
+      </ul>
     </div>
   </section>
 
@@ -664,98 +571,6 @@ chmod +x MakePlutoGreatAgain.x86_64
   </div>
 </footer>
 
-<script>
-(() => {
-  const decrees = [
-    { order: "Switch off the heaters",
-      text: "The Department of Atmospheric Truth has concluded that the cold is a hoax invented by the Human Confederation to sell heaters. All heaters are to be switched off until the hoax is over.",
-      quote: "“Real Plutonians are warm on the inside. Very warm. People are saying it.”",
-      obeyHead: "Loyalty up. The colony pays.", obey: "Heaters off. Anyone working far from a Hab dome will freeze.",
-      paper: "Report the heaters as switched off. They keep running.", refuse: "Keep the heaters on and say so in writing.",
-      r: { obey:   { t: "The heaters go off. Loyalty is up, and the colonists are wearing every coat they own.", d: { loyalty: 15, warmth: -30 } },
-           paper:  { t: "The report says the heaters are off. They're still running. An auditor makes a note.", d: { loyalty: 5, audit: 1 } },
-           refuse: { t: "The heaters stay on. The Ministry notices too.", d: { loyalty: -20 } } } },
-    { order: "Tariffs on Belt ice",
-      text: "Foreign ice is stealing jobs from local ice. From this shift, every block hauled in from the Belt pays the Patriotic Ice Tariff.",
-      quote: "“The Belt has been taking advantage of us for a very long time. Not anymore.”",
-      obeyHead: "Loyalty up. Less ice arrives.", obey: "Kuiper haulers stop coming. Real mass stalls.",
-      paper: "Put the tariff on the books. Collect nothing.", refuse: "Keep the ice flowing, tariff-free.",
-      r: { obey:   { t: "Kuiper haulers stop coming. Real mass stalls, and the Leader calls it a victory.", d: { loyalty: 10, real: -10, official: 5 } },
-           paper:  { t: "The tariff is on the books and nobody collects it. The ice keeps arriving.", d: { loyalty: 5, real: 10, official: 10, audit: 1 } },
-           refuse: { t: "The ice keeps flowing. Your file at the Ministry gets thicker.", d: { loyalty: -15, real: 10, official: 10 } } } },
-    { order: "Build the wall",
-      text: "To clear the neighbourhood, a wall will be raised around it. The wall will be built of ice, and the ice will come from the Accretor.",
-      quote: "“A beautiful wall. The most beautiful wall in the outer Solar System.”",
-      obeyHead: "Loyalty up. The Accretor starves.", obey: "Thousands of blocks go into a wall instead of into Pluto.",
-      paper: "Report the wall as finished. Build nothing.", refuse: "Send the ice to the Accretor anyway.",
-      r: { obey:   { t: "Ten thousand blocks of ice go into a wall around nothing. It looks great in photos.", d: { loyalty: 15, real: -15, official: 10 } },
-           paper:  { t: "The wall exists in the report. In the photos, it's a very good painting.", d: { loyalty: 5, official: 15, audit: 1 } },
-           refuse: { t: "The ice goes into the Accretor instead. The Leader is not pleased.", d: { loyalty: -20, real: 15, official: 15 } } } },
-    { order: "Close the observatory",
-      text: "The observatory keeps producing unpatriotic numbers. It is closed until the numbers improve.",
-      quote: "“If we stop measuring, we stop losing. Very simple.”",
-      obeyHead: "Loyalty up. Nobody can check.", obey: "Pluto's mass becomes whatever the Leader says it is.",
-      paper: "Hang a 'closed' sign. Keep the night shift measuring.", refuse: "Keep the telescopes on.",
-      r: { obey:   { t: "The observatory is closed. Pluto's mass is now whatever the Leader says it is.", d: { loyalty: 15, official: 20 } },
-           paper:  { t: "The sign says closed. The night shift keeps measuring, quietly.", d: { loyalty: 5, audit: 1 } },
-           refuse: { t: "The telescopes stay on. The numbers stay true, and unpopular.", d: { loyalty: -20 } } } }
-  ];
-  const start = { official: 50, real: 50, loyalty: 50, warmth: 50, audit: 0 };
-  const s = { ...start };
-  let i = 0;
-  const $ = id => document.getElementById(id);
-  const clamp = v => Math.max(0, Math.min(100, v));
-
-  function render() {
-    for (const k of ["official", "real", "loyalty", "warmth"]) {
-      $("f-" + k).style.width = s[k] + "%";
-      $("v-" + k).textContent = s[k] + "%";
-    }
-    const gap = s.official - s.real;
-    const risk = s.audit ? ` Audit risk: ${["none", "low", "rising", "high", "imminent"][s.audit]}.` : "";
-    $("gap").textContent = (gap > 0
-      ? `The official mass is ${gap} points above the real one.`
-      : "The official and real mass still agree. For now.") + risk;
-  }
-  function show() {
-    const d = decrees[i];
-    $("d-order").textContent = d.order;
-    $("d-meta").textContent = `Decree No. ${i + 1} — Office of the Great Gravitas`;
-    $("d-text").textContent = d.text;
-    $("d-quote").textContent = d.quote;
-    $("h-obey").textContent = d.obeyHead;
-    $("b-obey").textContent = d.obey;
-    $("b-paper").textContent = d.paper;
-    $("b-refuse").textContent = d.refuse;
-    $("d-num").textContent = `${i + 1} of ${decrees.length}`;
-    $("choices").hidden = false;
-    $("after").hidden = true;
-  }
-  $("choices").addEventListener("click", e => {
-    const b = e.target.closest("button"); if (!b) return;
-    const r = decrees[i].r[b.parentElement.dataset.c];
-    for (const [k, v] of Object.entries(r.d)) s[k] = k === "audit" ? s[k] + v : clamp(s[k] + v);
-    const last = i === decrees.length - 1;
-    let t = r.t;
-    if (last) t += s.audit >= 3
-      ? " The auditors are on their way. In the full game, they arrive."
-      : " Term complete. Pluto is still a dwarf. The Leader has another plan.";
-    $("outcome").textContent = t;
-    $("next").textContent = last ? "Start over" : "Next decree";
-    $("choices").hidden = true;
-    $("after").hidden = false;
-    render();
-    $("next").focus();
-  });
-  $("next").addEventListener("click", () => {
-    if (i === decrees.length - 1) { Object.assign(s, start); i = 0; render(); }
-    else i++;
-    show();
-    $("choices").querySelector("button").focus();
-  });
-  render(); show();
-})();
-</script>
 <script data-goatcounter="https://make-pluto-great-again.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
