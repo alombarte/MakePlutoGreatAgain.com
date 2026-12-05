@@ -30,6 +30,8 @@ chmod +x MakePlutoGreatAgain.x86_64
 
 The game tells you when a new version is out.
 
+It's also on [itch.io](https://makeplutogreatagain.itch.io/download), where the itch app installs it and keeps it up to date.
+
 ## Feedback and bugs
 
 - Found a bug? [Open an issue](https://github.com/alombarte/MakePlutoGreatAgain.com/issues/new?template=bug_report.yml). The template asks for what's needed to reproduce it.
