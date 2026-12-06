@@ -1,0 +1,76 @@
+# Newest first. A new release adds an entry at the top.
+- version: "0.5.4"
+  date: "2026-12-05"
+  notes: true
+  items:
+    - "Demolishing your only depot no longer leaves you unable to build another: loose ice pays for buildings."
+    - "The ice counter counts the ice on the ground and at the quarries too."
+    - "Demolishing the last depot that holds ice asks for a second click."
+    - "Cold waves have their own music."
+- version: "0.5.3"
+  date: "2026-12-05"
+  notes: true
+  items:
+    - "Children: no free bed, no baby. Newborns play and learn for 6 days before they work."
+    - "Colonists go to the canteen from the first hours, and the top bar counts the colonists lost."
+    - "Cold waves show on the top bar, and the Leader's visit and the Capital's move have their own music."
+    - "Moving the Ministry when the Capital moves no longer ends the game."
+- version: "0.5.2"
+  date: "2026-12-04"
+  notes: true
+  items:
+    - "Fixed colonists endlessly picking up ice and putting it back down in the cold season."
+    - "A new occupancy view (I): who is inside every building, against its places."
+    - "Clearer building: \"Can't build here\" says what is in the way, and only the resource your tool needs lights up."
+    - "The depots are just Depots now, and their \"full\" alert tells the truth."
+- version: "0.5.1"
+  date: "2026-12-04"
+  notes: true
+  items:
+    - "Hunger is on, gently: the Ministry feeds a small colony for free. Grow past it and build a Melter and algae tanks."
+    - "The Ministry memo says what the Ministry pays for at the start: heating gas and a canteen ration."
+    - "A calmer start: one tip at a time, and the first decree waits until you have built something."
+    - "Algae tanks are tall glass vats with rising bubbles."
+- version: "0.5"
+  date: "2026-12-04"
+  notes: true
+  items:
+    - "A new ending: publish the real figure, measured against a real planet, and your career ends."
+    - "The Envious Tribunal's vote in one five-row list, the same in the Plan tab, the Solar System chart and a new assembly screen."
+    - "New decrees: the Five-Year Plan, the Leader's visit down a red carpet, Census Day, Full Employment and a flat Pluto."
+    - "Debt gets serious: Patriotic Bonds, a credit rating and the bailiffs. Also tourist cruises and the Leader's Machine."
+    - "A guided start, and a build bar regrouped by what you want to do, with food, tholin and plastic."
+    - "Shorter texts, a UI scale setting, and big colonies three times faster."
+- version: "0.4"
+  date: "2026-12-02"
+  notes: true
+  items:
+    - "Heat stops being free. After the Envious Tribunal's first assembly, heaters burn gas: scrape methane frost, fill cylinders and ration the fuel."
+    - "A second settlement, the Leader's gift from Year 2, with convoys between the two from the State Garage."
+    - "Ranks from Clerk to Leader's Favourite, each with a perk, and Ministry favours you pay for with loyalty."
+    - "Save your game under a name and load any saved game."
+    - "Buildings rendered in 3D, and time told in Plutonian hours."
+    - "The career goes on after Plutoid, with a new plan every year."
+- version: "0.3"
+  date: "2026-11-29"
+  notes: true
+  items:
+    - "The Ice Compressor presses five blocks into one dense block that stores better and melts slower. The Monument and the Observatory need it."
+    - "Lying on paper before a vote is a real gamble: the Tribunal's purity audit catches each lie 30% of the time."
+    - "Colonists only set off on a long haul with warmth enough for the whole trip."
+    - "Hover the map to see what's there: craters, landmarks, and how much ice a quarry would cut."
+- version: "0.2"
+  date: "2026-11-29"
+  notes: true
+  items:
+    - "A new look: an isometric view, Pluto as a round slab floating in space, real mountains and craters, and the illustrator's art across the game."
+    - "Career mode: a long game of years, with plans, seasons, the Envious Tribunal's vote and promotions."
+    - "Ice moves as blocks you can see: cut at the quarries, carried by colonists, stacked in the depots."
+    - "Cold waves, and an Observatory to see them coming."
+    - "Debt, rallies, propaganda, new decrees, five postings, difficulty levels and a tutorial."
+    - "The game tells you when a new version is out."
+- version: "0.1"
+  date: "2026-11-23"
+  notes: false
+  items:
+    - "The first build, for friends to try: colony logistics on Pluto's real terrain, the Leader's decrees, and the goal of making Pluto a planet again."

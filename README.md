@@ -39,4 +39,4 @@ It's also on [itch.io](https://makeplutogreatagain.itch.io/download), where the 
 
 ## About this repository
 
-The game's source code isn't public. This repository holds the website, which is deployed to GitHub Pages from `site/`, and the game's releases and issue tracker.
+The game's source code isn't public. This repository holds the website, which is built with [Hugo](https://gohugo.io) from `site/` and deployed to GitHub Pages, and the game's releases and issue tracker.

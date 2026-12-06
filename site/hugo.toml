@@ -1,0 +1,51 @@
+baseURL = "https://makeplutogreatagain.com/"
+locale = "en"
+title = "Make Pluto Great Again"
+disableKinds = ["taxonomy", "term", "rss"]
+disableHugoGeneratorInject = true
+
+[outputFormats.version]
+mediaType = "application/json"
+baseName = "version"
+isPlainText = true
+notAlternative = true
+
+[outputs]
+home = ["html", "version"]
+
+# Bump these on each release. version.json (read by the game's update
+# check), the page texts and the download links all come from here.
+[params]
+version = "0.5.4"
+released = "2026-12-05"
+releases = "https://github.com/alombarte/MakePlutoGreatAgain.com/releases"
+itch = "https://makeplutogreatagain.itch.io/download"
+feedback = "https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform"
+issues = "https://github.com/alombarte/MakePlutoGreatAgain.com/issues/new?template=bug_report.yml"
+email = "hello@makeplutogreatagain.com"
+
+# Top bar: anchors of the home page. On other pages they point back home.
+[[menus.main]]
+name = "The game"
+url = "#game"
+weight = 10
+[[menus.main]]
+name = "How to play"
+url = "#how"
+weight = 20
+[[menus.main]]
+name = "Screenshots"
+url = "#screenshots"
+weight = 30
+[[menus.main]]
+name = "Download"
+url = "#download"
+weight = 40
+[[menus.main]]
+name = "FAQ"
+url = "#faq"
+weight = 50
+[[menus.main]]
+name = "About"
+url = "#about"
+weight = 60

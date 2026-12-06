@@ -1,0 +1,250 @@
+{{ define "main" }}
+{{- $v := site.Params.version -}}
+{{- $dl := printf "%s/download/v%s/MakePlutoGreatAgain-v%s-" site.Params.releases $v $v -}}
+<header class="hero" id="top">
+  <picture>
+    <source srcset="/img/key-art.webp" type="image/webp">
+    <img src="/img/key-art.jpg" width="1672" height="933"
+         alt="Key art: the Leader, in a dark space suit with a faceless visor and a red sash, points up at Pluto beside a frozen colony of igloos, an ice pit and a domed Ministry.">
+  </picture>
+  <div class="hero-title">
+    <h1><picture><source srcset="/img/logo.webp" type="image/webp"><img src="/img/logo.png" width="900" height="408" alt="Make Pluto Great Again"></picture></h1>
+    <p>Build the colony. Survive the decrees.<br>Become a planet again.</p>
+  </div>
+  <a class="hero-cta" href="#download"><span class="t">Download</span><small>Version {{ $v }} · Windows · macOS · Linux</small></a>
+</header>
+
+<div class="pitch ribbon">
+  <div class="wrap">
+    <div class="intro">
+      <h2 class="t outlined kicker">A colony-building game</h2>
+      <blockquote>Pluto was demoted by 400 astronomers in 2006. Now the Leader wants it back. As the only civil servant who can count, keep a frozen colony running, meet absurd decrees, fudge the numbers — and try not to notice who's really doing all the work.</blockquote>
+      <ul class="tags" aria-label="Genres">
+        <li>Colony sim</li><li>City builder</li><li>Management</li><li>Logistics</li><li>Strategy</li><li>Political satire</li><li>Isometric</li><li>Single-player</li>
+      </ul>
+    </div>
+    <div class="side">
+      <a class="stamp" href="#download">
+        <div class="sub">Download</div>
+        <div class="main t">Version {{ $v }}</div>
+        <div class="os">Windows, Linux and macOS</div>
+      </a>
+      <p class="early">The game is in development. Early development. Sooooooooooo early that Pluto is still a planet.</p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="rules navy">
+    <div class="wrap">
+      <h2 class="t">Two out of three is not enough</h2>
+      <div class="measure">
+        <p>In 2006, astronomers meeting in Prague voted on what makes a planet. About 2,000 of them were supposed to vote. Most had already gone home. The 400 who stayed decided for everyone. Three rules. Pluto met two.</p>
+        <p class="rigged">The Leader has seen the numbers. It was rigged.</p>
+      </div>
+      <ol>
+        <li class="panel"><span class="n t">1</span><span class="what t">Orbits the Sun</span><span class="v">Passed</span></li>
+        <li class="panel"><span class="n t">2</span><span class="what t">Is round</span><span class="v">Passed</span></li>
+        <li class="panel fail"><span class="n t">3</span><span class="what t">Has cleared its neighbourhood</span><span class="v">Failed</span></li>
+      </ol>
+      <div class="measure">
+        <p>Centuries later, the Human Confederation rules the Solar System. Planets get a seat, a vote and their own ice. Dwarfs pay tax.</p>
+        <p>The Great Gravitas, Pluto's Leader, wants the title back. He reads "clear the neighbourhood" as housekeeping and blames the Kuipers, migrants from the Belt, for everything. The Kuipers are the ones keeping the colony alive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="game" aria-labelledby="game-h">
+    <div class="wrap split">
+      <div>
+        <h2 class="t" id="game-h">What the game is</h2>
+        <p>Make Pluto Great Again is a single-player colony-building and management game, seen in isometric view, set on a frozen Pluto.</p>
+        <p>You play a civil servant at the Department of Orbital Hygiene. You don't control anyone directly. You place the buildings and the colony runs itself: Plutonians and Kuipers cut the ice, haul it to the depots and build whatever you place.</p>
+        <p>Then the Leader sends a decree. Decrees are not written with your colony in mind. You decide what to do with each one, and you live with the consequences.</p>
+        <p class="rigged">Leaders are to be followed. Civil servants who disagree are reassigned. Nobody has seen where.</p>
+      </div>
+      <div class="goal panel">
+        <h3 class="t">The goal</h3>
+        <p class="big">Make Pluto heavy enough to be a planet again.</p>
+        <p>Cut ice and feed it to the Mass Accretor, block by block. The Planethood meter tracks Pluto's mass against what it needs to clear its neighbourhood. Get there and the Envious Tribunal has to vote again.</p>
+        <p class="big">And don't let your colony die.</p>
+        <p>Plutonians and Kuipers are built from Pluto itself: bones of water ice, blood of liquid nitrogen. It flows between 63 and 77 kelvin (−210 to −196 °C, −346 to −321 °F). Pluto is 40 kelvin (−233 °C, −388 °F). Out in the open a colonist slows down, then freezes solid, and if nobody warms them up, they die. Put heaters near the work and hab domes near the heaters. No free beds, no new arrivals.</p>
+        <p>At first the Leader pays for the heat. After the Envious Tribunal's first assembly, heaters burn gas: scrape methane frost, fill cylinders, and keep them coming. A heater out of gas goes dark.</p>
+        <p>You lose if:</p>
+        <ul class="lose">
+          <li>your loyalty hits zero and you are "reassigned" (fudged reports help, until an audit catches them);</li>
+          <li>the colony is lost: no colonists left, or no Ministry.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="navy" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 class="t" id="how-h">How to play</h2>
+      <ol class="steps">
+        <li class="panel"><h3 class="t">Build</h3><p>Place ice quarries, depots, heaters, hab domes and the Mass Accretor, then methane scrapers and a gas plant for when the heat stops being free. Keep everyone warm: a colonist left in the cold freezes to death.</p></li>
+        <li class="panel"><h3 class="t">Let it run</h3><p>Colonists pick up the jobs on their own. Watch the ice flow, find the bottlenecks, fix them.</p></li>
+        <li class="panel"><h3 class="t">Handle the decree</h3><p>Obey and the colony takes the hit. Obey on paper and the numbers drift apart. Refuse and your loyalty drops.</p></li>
+        <li class="panel"><h3 class="t">Meet the quota</h3><p>Every few shifts the Ministry reports Pluto's official mass. Miss the Leader's quota and you lose loyalty. Obeying on paper inflates the official figure. The real one is in the report too.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screenshots" class="screens" aria-labelledby="shots-h">
+    <div class="wrap">
+      <h2 class="t" id="shots-h">Official photographs</h2>
+      <div class="measure"><p>Approved by the Ministry.</p></div>
+      <ul class="shots">
+        <li><figure>
+          <a href="/img/shots/colony.jpg"><picture><source srcset="/img/shots/colony.webp" type="image/webp"><img src="/img/shots/colony.jpg" width="1600" height="900" loading="lazy" alt="A colony on Pluto: ice hab domes, heaters, ice quarries, the domed Ministry and colonists in space suits carrying ice blocks."></picture></a>
+          <figcaption>Hab domes, heaters, ice quarries and the Ministry. You place the buildings; the colonists carry the ice on their own.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/visit.jpg"><picture><source srcset="/img/shots/visit.webp" type="image/webp"><img src="/img/shots/visit.jpg" width="1600" height="900" loading="lazy" alt="The colony with the Leader's route marked as a red carpet and red rings around the ice quarries he would see."></picture></a>
+          <figcaption>The Leader is visiting. His route is on the map, and everything he shouldn't see is ringed in red.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/cruise.jpg"><picture><source srcset="/img/shots/cruise.webp" type="image/webp"><img src="/img/shots/cruise.jpg" width="1600" height="900" loading="lazy" alt="A crowd of tourists in colourful space suits fills the colony around a landed cruise ship."></picture></a>
+          <figcaption>A tourist cruise lands. They photograph everything, and a frozen tourist means one star.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/solar.jpg"><picture><source srcset="/img/shots/solar.webp" type="image/webp"><img src="/img/shots/solar.jpg" width="1600" height="900" loading="lazy" alt="The Solar System chart: the planets' orbits with a vote badge on each planet, and Pluto's file on a parchment card."></picture></a>
+          <figcaption>The Solar System chart: how every planet would vote on Pluto if the Envious Tribunal met today.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/ledger.jpg"><picture><source srcset="/img/shots/ledger.webp" type="image/webp"><img src="/img/shots/ledger.jpg" width="1600" height="900" loading="lazy" alt="The ledger's Plan tab: a chart of official mass against real mass, the player's career and the Tribunal's checklist."></picture></a>
+          <figcaption>The ledger: the official mass, the real one, and what the Tribunal will check.</figcaption>
+        </figure></li>
+        <li class="wide"><figure>
+          <a href="/img/shots/decree.jpg"><picture><source srcset="/img/shots/decree.webp" type="image/webp"><img src="/img/shots/decree.jpg" width="1600" height="900" loading="lazy" alt="A decree card: the faceless Leader in a medallion, the decree The Leader Visits the Colony, and three buttons: Obey, Obey on paper and Refuse."></picture></a>
+          <figcaption>A decree arrives. Obey, obey on paper or refuse: every answer costs something.</figcaption>
+        </figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="features navy">
+    <div class="wrap">
+      <h2 class="t">Some planets are born. Ours will be re&#8209;elected.</h2>
+      <ul>
+        <li class="panel"><h3 class="t">Become a planet again</h3><p>Grow Pluto's mass one ice block at a time until it finally clears the neighbourhood.</p></li>
+        <li class="panel"><h3 class="t">Decrees that break your colony</h3><p>Obey, obey on paper or refuse. Every choice costs you something.</p></li>
+        <li class="panel"><h3 class="t">Fudge the numbers</h3><p>The official mass and the real mass drift apart, and every lie on paper risks an audit.</p></li>
+        <li class="panel"><h3 class="t">Heat is a privilege</h3><p>The Leader's free heat ends at the first assembly. From then on every heater burns gas you have to scrape, fill and ration.</p></li>
+        <li class="panel"><h3 class="t">A second settlement</h3><p>From Year 2, a new rank or a bigger colony earns the Leader's gift of a new settlement. Send convoys between the two from the State Garage, burning gas on the road.</p></li>
+        <li class="panel"><h3 class="t">Scapegoats do the work</h3><p>A satire of scapegoating politics. The people the regime blames are the ones holding the colony together.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="dl-h">
+    <div class="wrap">
+      <h2 class="t" id="dl-h">Download and install</h2>
+      <div class="measure"><p>Version {{ $v }} is out, with hunger, new decrees, Patriotic Bonds and a credit rating, tourist cruises, the Leader's Machine and a guided start. It's early, but you can play it. <a href="#changelog">What's new</a>.</p></div>
+      <div class="platforms">
+        <div class="platform panel">
+          <h3 class="t">Windows</h3>
+          <p class="arch">Windows 10 or later, 64-bit</p>
+          <ol>
+            <li>Unzip the <code>.zip</code> file.</li>
+            <li>Run <code>MakePlutoGreatAgain.exe</code>.</li>
+          </ol>
+          <p class="note">If Windows says "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</p>
+          <a class="cta" href="{{ $dl }}windows.zip">Download</a>
+        </div>
+        <div class="platform panel">
+          <h3 class="t">macOS</h3>
+          <p class="arch">Apple Silicon and Intel</p>
+          <ol>
+            <li>Unzip the file and drag <b>Make Pluto Great Again</b> into Applications.</li>
+            <li>The first time, macOS will say the app "is damaged" or "can't be opened". It isn't damaged: it just isn't notarized by Apple. Open Terminal and run:
+              <pre><code>xattr -dr com.apple.quarantine "/Applications/Make Pluto Great Again.app"</code></pre></li>
+            <li>Open it as usual.</li>
+          </ol>
+          <a class="cta" href="{{ $dl }}macos.zip">Download</a>
+        </div>
+        <div class="platform panel">
+          <h3 class="t">Linux</h3>
+          <p class="arch">x86_64</p>
+          <ol>
+            <li>Extract and run it:
+              <pre><code>tar xzf MakePlutoGreatAgain-*-linux.tar.gz
+chmod +x MakePlutoGreatAgain.x86_64
+./MakePlutoGreatAgain.x86_64</code></pre></li>
+          </ol>
+          <a class="cta" href="{{ $dl }}linux.tar.gz">Download</a>
+        </div>
+      </div>
+      <div class="measure after-dl">
+        <p>Requirements: any computer with OpenGL&nbsp;3.3, which is almost anything from the last ten years.</p>
+        <p>The game tells you when a new version is out.</p>
+        <p>Also on <a href="{{ site.Params.itch }}">itch.io</a>, where the itch app installs it and keeps it up to date.</p>
+      </div>
+      <div class="measure faq changelog" id="changelog">
+        <h3 class="t">Changelog</h3>
+      {{- range hugo.Data.changelog }}
+      <details>
+        <summary>Version {{ .version }} <span class="date">{{ .date }}</span></summary>
+        <ul>
+          {{- range .items }}
+          <li>{{ . }}</li>
+          {{- end }}
+        </ul>
+        {{- if .notes }}
+        <p class="all"><a href="{{ site.Params.releases }}/tag/v{{ .version }}">All the changes in version {{ .version }}</a></p>
+        {{- end }}
+      </details>
+      {{- end }}
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="navy faq" aria-labelledby="faq-h">
+    <div class="wrap"><div class="measure">
+      <h2 class="t" id="faq-h">FAQ</h2>
+      <details>
+        <summary>Is it finished?</summary>
+        <p>No. It's early. Very early. Expect bugs, rough edges and missing pieces, and tell me about them.</p>
+      </details>
+      <details>
+        <summary>Why do Windows and macOS warn me about it?</summary>
+        <p>Because the game isn't signed with a paid certificate from Microsoft or Apple. That's normal for small independent games. The steps above get you past the warning.</p>
+      </details>
+      <details>
+        <summary>Is it about real politicians?</summary>
+        <p>No. It's a satire of scapegoating politics, and everyone in it is invented: the Leader, the Plutonians, the Kuipers and every slogan. The joke is always on the regime, never on the people it blames.</p>
+      </details>
+      <details>
+        <summary>Is there combat?</summary>
+        <p>No. Your weapons are ice, forms and creative accounting.</p>
+      </details>
+    </div></div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap split">
+      <div>
+        <h2 class="t" id="about-h">Who makes it</h2>
+        <p class="big">This is my first game.</p>
+        <p>I've spent my career on high-performance software: servers, gateways, web backends. Never a game. These days I'm a CEO: contracts, finances, people. My chances of writing code at work are somewhere between zero and none. This game is my escape, and a builder, because I've always loved them.</p>
+        <p>It's a hobby project, made in my spare time with the help of AI, and my first time with Godot and Blender.</p>
+      </div>
+      <div class="goal panel">
+        <h3 class="t">Tell me what you think</h3>
+        <p>Feedback is the whole point. A few things I'd love to know:</p>
+        <ul class="lose">
+          <li>After reading this page, is it clear what the game is about?</li>
+          <li>Does it make you want to play it? Why, or why not?</li>
+          <li>What do you expect from a colony builder that you don't see here?</li>
+          <li>Once you've played: where did you get stuck, what got boring, and how did it run on your computer?</li>
+        </ul>
+        <p><a class="cta" href="{{ site.Params.feedback }}">Send feedback</a></p>
+        <p>Found a bug? <a href="{{ site.Params.issues }}">Open an issue on GitHub</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="band ribbon"><p class="t outlined">Further reading is mandatory</p></div>
+</main>
+{{ end }}

@@ -1,0 +1,6 @@
+{
+  "latest": "{{ site.Params.version }}",
+  "released": "{{ site.Params.released }}",
+  "download": "{{ site.Params.releases }}/latest",
+  "notes": "Version {{ site.Params.version }} is out."
+}
