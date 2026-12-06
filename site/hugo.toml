@@ -23,6 +23,8 @@ itch = "https://makeplutogreatagain.itch.io/download"
 feedback = "https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform"
 issues = "https://github.com/alombarte/MakePlutoGreatAgain.com/issues/new?template=bug_report.yml"
 email = "hello@makeplutogreatagain.com"
+# YouTube id of the trailer. The player loads only when someone clicks play.
+trailer = "TaB4CzfjysI"
 # Wiki sections whose "spoiler" entries go behind a warning. Spoiler
 # entries in other sections are shown like any other (like most game wikis).
 wikiHideSpoilers = ["decrees"]

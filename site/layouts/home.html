@@ -2,16 +2,22 @@
 {{- $v := site.Params.version -}}
 {{- $dl := printf "%s/download/v%s/MakePlutoGreatAgain-v%s-" site.Params.releases $v $v -}}
 <header class="hero" id="top">
-  <picture>
-    <source srcset="/img/key-art.webp" type="image/webp">
-    <img src="/img/key-art.jpg" width="1672" height="933"
-         alt="Key art: the Leader, in a dark space suit with a faceless visor and a red sash, points up at Pluto beside a frozen colony of igloos, an ice pit and a domed Ministry.">
-  </picture>
-  <div class="hero-title">
-    <h1><picture><source srcset="/img/logo.webp" type="image/webp"><img src="/img/logo.png" width="900" height="408" alt="Make Pluto Great Again"></picture></h1>
-    <p>Build the colony. Survive the decrees.<br>Become a planet again.</p>
+  <div class="wrap hero-grid">
+    <div class="hero-title">
+      <h1><picture><source srcset="/img/logo.webp" type="image/webp"><img src="/img/logo.png" width="900" height="408" alt="Make Pluto Great Again"></picture></h1>
+      <p>Build the colony. Survive the decrees.<br>Become a planet again.</p>
+      <a class="hero-cta" href="#download"><span class="t">Download</span><small>Version {{ $v }} · Windows · macOS · Linux</small></a>
+    </div>
+    {{- with site.Params.trailer }}
+    <div class="video" data-yt="{{ . }}">
+      <a class="poster" href="https://www.youtube.com/watch?v={{ . }}" aria-label="Play the trailer, one minute (plays from YouTube)">
+        <picture><source srcset="/img/trailer.webp" type="image/webp"><img src="/img/trailer.jpg" width="1280" height="720" alt="A frame from the trailer: a tourist cruise has landed in the colony on Pluto, and a crowd of tourists fills the square."></picture>
+        <span class="play" aria-hidden="true"></span>
+        <span class="label">Watch the trailer <small>1 min</small></span>
+      </a>
+    </div>
+    {{- end }}
   </div>
-  <a class="hero-cta" href="#download"><span class="t">Download</span><small>Version {{ $v }} · Windows · macOS · Linux</small></a>
 </header>
 
 <div class="pitch ribbon">
@@ -247,4 +253,20 @@ chmod +x MakePlutoGreatAgain.x86_64
 
   <div class="band ribbon"><p class="t outlined">Further reading is mandatory</p></div>
 </main>
+{{- with site.Params.trailer }}
+<script>
+document.querySelectorAll(".hero .video[data-yt]").forEach(function (box) {
+  box.querySelector(".poster").addEventListener("click", function (e) {
+    e.preventDefault();
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.yt + "?autoplay=1&rel=0";
+    f.title = "Make Pluto Great Again: official trailer";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    box.replaceChildren(f);
+  });
+});
+</script>
+{{- end }}
 {{ end }}
