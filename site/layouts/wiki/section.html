@@ -1,0 +1,33 @@
+{{ define "main" }}
+<main class="wiki">
+{{- if eq .RelPermalink "/wiki/" }}
+  <section class="wiki-head navy">
+    <div class="wrap">
+      <h1 class="t">The Pluto wiki</h1>
+      <div class="measure">
+        <p class="big">How Pluto works: every building, resource, vehicle and decree.</p>
+        <p>Written for version {{ hugo.Data.wiki.version }}; the game changes fast, so a number here may be out of date. Decrees that come later in the game stay hidden until you open them.</p>
+      </div>
+    </div>
+  </section>
+  {{- range .Sections.ByWeight }}
+  <section class="wiki-list" id="{{ .Params.section_id }}">
+    <div class="wrap">
+      <h2 class="t"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{ partial "wiki-groups.html" . }}
+    </div>
+  </section>
+  {{- end }}
+{{- else }}
+  <section class="wiki-head navy">
+    <div class="wrap">
+      {{ partial "wiki-crumbs.html" . }}
+      <h1 class="t">{{ .Title }}</h1>
+    </div>
+  </section>
+  <section class="wiki-list">
+    <div class="wrap">{{ partial "wiki-groups.html" . }}</div>
+  </section>
+{{- end }}
+</main>
+{{ end }}

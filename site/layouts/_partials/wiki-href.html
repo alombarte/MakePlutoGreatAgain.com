@@ -1,0 +1,6 @@
+{{- /* Path of a wiki entry by id, or "" if there is no such entry. */ -}}
+{{- $href := "" -}}
+{{- with index (where hugo.Data.wiki.entries "id" .) 0 -}}
+  {{- $href = printf "/wiki/%s/%s/" .section .id -}}
+{{- end -}}
+{{- return $href -}}

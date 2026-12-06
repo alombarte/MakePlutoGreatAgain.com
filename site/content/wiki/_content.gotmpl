@@ -1,0 +1,29 @@
+{{/* Builds the wiki pages from data/wiki.json (exported by the game). */}}
+{{- $w := hugo.Data.wiki -}}
+{{- range $w.sections -}}
+  {{- $.AddPage (dict
+      "path" .id
+      "kind" "section"
+      "title" .name
+      "weight" .order
+      "params" (dict "section_id" .id)
+  ) -}}
+{{- end -}}
+{{- range $w.entries -}}
+  {{- $.AddPage (dict
+      "path" (printf "%s/%s" .section .id)
+      "kind" "page"
+      "title" .name
+      "weight" (add .order 1)
+      "content" (dict "mediaType" "text/markdown" "value" .body)
+      "params" (dict
+        "entry_id" .id
+        "summary" .summary
+        "description" .summary
+        "image" .image
+        "stats" .stats
+        "effects" (.effects | default "")
+        "category" (.category | default "")
+        "spoiler" (and .spoiler (in site.Params.wikiHideSpoilers .section)))
+  ) -}}
+{{- end -}}

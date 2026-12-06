@@ -1,0 +1,3 @@
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/wiki/">Wiki</a>
+{{- if and .IsPage .Parent }} <span aria-hidden="true">›</span> <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a>{{ end -}}
+</nav>

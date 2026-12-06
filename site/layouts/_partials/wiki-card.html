@@ -1,0 +1,4 @@
+<li><a class="wiki-card panel{{ if not .Params.image }} noimg{{ end }}" href="{{ .RelPermalink }}">
+  {{- with .Params.image }}<span class="pic">{{ partial "wiki-img.html" (dict "name" . "alt" "" "size" 96) }}</span>{{ end }}
+  <span class="txt"><span class="name t">{{ .Title }}</span>{{ if .Params.spoiler }} <span class="spoiler-tag">Spoiler</span>{{ end }}<span class="sum">{{ if .Params.spoiler }}Comes later in the game.{{ else }}{{ .Params.summary }}{{ end }}</span></span>
+</a></li>

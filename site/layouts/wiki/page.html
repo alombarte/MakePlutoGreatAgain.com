@@ -1,0 +1,44 @@
+{{ define "main" }}
+<main class="wiki">
+  <section class="wiki-head navy">
+    <div class="wrap">
+      {{ partial "wiki-crumbs.html" . }}
+      <div class="entry-top{{ if not .Params.image }} noimg{{ end }}">
+        {{- with .Params.image }}
+        <figure class="entry-pic panel">{{ partial "wiki-img.html" (dict "name" . "alt" $.Title "size" 256) }}</figure>
+        {{- end }}
+        <div>
+          <h1 class="t">{{ .Title }}</h1>
+          {{ if not .Params.spoiler }}<p class="big">{{ .Params.summary }}</p>{{ end }}
+          {{- with .Params.stats }}
+          <dl class="stats">
+            {{- range . }}
+            <div><dt>{{ .label }}</dt><dd>{{ $.RenderString .value }}</dd></div>
+            {{- end }}
+          </dl>
+          {{- end }}
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="entry-body">
+    <div class="wrap"><div class="measure prose">
+      {{- if .Params.spoiler }}
+      <details class="spoiler"><summary>This decree comes later in the game. Show it anyway.</summary>
+      <p class="big">{{ .Params.summary }}</p>
+      {{ .Content }}
+      {{ template "effects" . }}
+      </details>
+      {{- else }}
+      {{ .Content }}
+      {{ template "effects" . }}
+      {{- end }}
+      <p class="back"><a href="{{ .Parent.RelPermalink }}">Back to {{ .Parent.Title }}</a> · <a href="/wiki/">Wiki home</a></p>
+    </div></div>
+  </section>
+</main>
+{{ end }}
+{{ define "effects" }}{{ with .Params.effects }}
+      <details class="effects"><summary>What happens if you obey, obey on paper or refuse</summary>
+      {{ $.RenderString (dict "display" "block") . }}
+      </details>{{ end }}{{ end }}

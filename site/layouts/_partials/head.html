@@ -1,8 +1,9 @@
 {{- $v := site.Params.version -}}
 {{- $title := printf "%s – %s" .Title site.Title -}}
-{{- $desc := .Description -}}
+{{- $desc := .Description | default .Params.summary -}}
+{{- if .Params.spoiler }}{{ $desc = printf "A decree in Make Pluto Great Again. Spoiler: it comes later in the game." }}{{ end -}}
 {{- $ogTitle := .Title -}}
-{{- $ogDesc := .Description -}}
+{{- $ogDesc := $desc -}}
 {{- if .IsHome -}}
   {{- $title = printf "%s – a satirical colony-building game" site.Title -}}
   {{- $desc = printf "A satirical colony-building game. Pluto was demoted by 400 astronomers in 2006. Now the Leader wants it back. A colony-logistics game of absurd decrees and fudged numbers. Download version %s for Windows, Linux and macOS." $v -}}
@@ -31,4 +32,4 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wdth,wght@62.5,800&family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 {{ with resources.Get "css/site.css" }}<style>
-{{ .Content | safeCSS }}</style>{{ end }}
+{{ .Content | safeCSS }}{{ if eq $.Section "wiki" }}{{ with resources.Get "css/wiki.css" }}{{ .Content | safeCSS }}{{ end }}{{ end }}</style>{{ end }}

@@ -1,0 +1,16 @@
+{{- /* Cards of a wiki section, grouped by category when the entries have one. */ -}}
+{{- $pages := .Pages.ByWeight -}}
+{{- $cats := slice -}}
+{{- range $pages }}{{ with .Params.category }}{{ if not (in $cats .) }}{{ $cats = $cats | append . }}{{ end }}{{ end }}{{ end -}}
+{{- if $cats }}
+  {{- range $cats }}{{ $c := . }}
+  <h3 class="t">{{ $c }}</h3>
+  <ul class="wiki-cards">{{ range where $pages "Params.category" $c }}{{ partial "wiki-card.html" . }}{{ end }}</ul>
+  {{- end }}
+  {{- with where $pages "Params.category" "" }}
+  <h3 class="t">The Ministry</h3>
+  <ul class="wiki-cards">{{ range . }}{{ partial "wiki-card.html" . }}{{ end }}</ul>
+  {{- end }}
+{{- else }}
+  <ul class="wiki-cards">{{ range $pages }}{{ partial "wiki-card.html" . }}{{ end }}</ul>
+{{- end }}

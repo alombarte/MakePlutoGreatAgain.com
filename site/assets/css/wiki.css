@@ -1,0 +1,49 @@
+
+/* Wiki (only on /wiki/ pages) */
+.topbar ul a[aria-current] { color: var(--gold); }
+.wiki section { padding: clamp(2.2rem, 5vw, 3.5rem) 0; }
+.wiki h1.t { font-size: clamp(2.6rem, 6.5vw, 4.6rem); margin: 0 0 1rem; color: var(--gold); }
+.wiki h2.t { font-size: clamp(2.1rem, 5vw, 3.2rem); margin-bottom: 1.2rem; }
+.wiki h2.t a { color: inherit; text-decoration: none; }
+.wiki h2.t a:hover { color: var(--kit-cream); }
+.wiki h3.t { margin: 2rem 0 .9rem; color: var(--cream); }
+.wiki .big { font-size: 1.3rem; color: var(--kit-cream); }
+.wiki-head { border-bottom: 3px solid var(--gold); }
+.wiki-list + .wiki-list { padding-top: 0; }
+.crumbs { font: 700 .95rem/1.4 var(--text); color: var(--grey); margin-bottom: 1rem; }
+.crumbs a { color: var(--grey); text-decoration: none; }
+.crumbs a:hover { color: var(--gold); }
+
+/* Cards */
+.wiki-cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.wiki-card { display: flex; gap: .9rem; align-items: center; height: 100%; padding: .7rem .9rem; text-decoration: none; color: var(--cream); border-width: 2px; }
+.wiki-card:hover { border-color: var(--kit-cream); }
+.wiki-card .pic { flex: none; width: 72px; height: 72px; display: grid; place-items: center; }
+.wiki-card .pic img { max-width: 72px; max-height: 72px; width: auto; height: auto; }
+.wiki-card .txt { display: block; min-width: 0; }
+.wiki-card .name { display: inline; font-size: 1.45rem; color: var(--gold); }
+.wiki-card .sum { display: block; margin-top: .3rem; font-size: .95rem; line-height: 1.4; }
+.wiki-card.noimg { padding-block: .9rem; align-items: flex-start; }
+.spoiler-tag { font: 700 .75rem/1 var(--text); color: var(--kit-cream); background: var(--red-dark); border: 1px solid var(--gold); padding: .15rem .35rem; vertical-align: .3em; }
+
+/* Entry */
+.entry-top { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 760px) { .entry-top { grid-template-columns: 18rem 1fr; } .entry-top.noimg { grid-template-columns: 1fr; } }
+.entry-pic { margin: 0; padding: 1rem; display: grid; place-items: center; min-height: 12rem; background: radial-gradient(circle at 50% 60%, #262b40, var(--ink) 75%); }
+.entry-pic img { max-height: 20rem; width: auto; }
+.stats { margin: 1.2rem 0 0; display: grid; gap: 0; max-width: 40rem; border-top: 2px solid var(--slate); }
+.stats div { display: grid; grid-template-columns: minmax(8rem, 13rem) 1fr; gap: 1rem; padding: .45rem 0; border-bottom: 2px solid var(--slate); }
+.stats dt { font: 700 .95rem/1.5 var(--text); color: var(--grey); }
+.stats dd { margin: 0; font-size: 1.02rem; line-height: 1.5; }
+@media (max-width: 520px) { .stats div { grid-template-columns: 1fr; gap: 0; } }
+
+.prose ul, .prose ol { padding-left: 1.3rem; margin: 0 0 1em; }
+.prose li { margin-bottom: .4rem; }
+.prose strong { color: var(--kit-cream); }
+.prose img.wiki-inline { max-height: 9rem; width: auto; margin: 1.6rem 0 .6rem; }
+.prose .back { margin-top: 2.5rem; font-size: 1rem; }
+.spoiler summary { cursor: pointer; font-weight: 700; color: var(--kit-cream); border: 2px solid var(--red); padding: .7rem 1rem; margin-bottom: 1.2rem; }
+.effects { margin-top: 1.5rem; border: 2px solid var(--slate); padding: 0 1rem; }
+.effects summary { cursor: pointer; font-weight: 700; color: var(--gold); padding: .7rem 0; }
+.effects[open] summary { border-bottom: 2px solid var(--slate); margin-bottom: 1rem; }
+.spoiler .effects { margin-bottom: 1rem; }

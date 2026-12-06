@@ -1,0 +1,11 @@
+{{- $d := .Destination -}}
+{{- if hasPrefix $d "img:" -}}
+  {{- with resources.Get (printf "wiki/img/%s" (strings.TrimPrefix "img:" $d)) -}}
+    {{- $i := .Process "webp q85" -}}
+    <img class="wiki-inline" src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $.PlainText }}" loading="lazy">
+  {{- else -}}
+    {{ errorf "wiki image not found: %s" $d }}
+  {{- end -}}
+{{- else -}}
+  <img src="{{ $d | safeURL }}" alt="{{ .PlainText }}">
+{{- end -}}

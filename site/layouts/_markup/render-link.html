@@ -1,0 +1,10 @@
+{{- $d := .Destination -}}
+{{- if hasPrefix $d "wiki:" -}}
+  {{- with partial "wiki-href.html" (strings.TrimPrefix "wiki:" $d) -}}
+    <a href="{{ . }}">{{ $.Text }}</a>
+  {{- else -}}
+    {{ $.Text }}
+  {{- end -}}
+{{- else -}}
+  <a href="{{ $d | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix $d "http" }} rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- end -}}

@@ -1,0 +1,9 @@
+{{- /* Wiki picture: .name (file in assets/wiki/img), .alt, .size (CSS px; 2x source). */ -}}
+{{- with .name -}}
+  {{- with resources.Get (printf "wiki/img/%s" .) -}}
+    {{- $px := mul $.size 2 -}}
+    {{- $i := . -}}
+    {{- if or (gt .Width $px) (gt .Height $px) }}{{ $i = .Fit (printf "%dx%d webp q85" $px $px) }}{{ else }}{{ $i = .Process "webp q85" }}{{ end -}}
+    <img src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $.alt }}" loading="lazy">
+  {{- end -}}
+{{- end -}}

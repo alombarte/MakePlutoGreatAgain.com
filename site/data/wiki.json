@@ -1,0 +1,2393 @@
+{
+  "entries": [
+    {
+      "body": "You are the only civil servant on Pluto who can count. The Leader wants Pluto to be a planet; your job is to make the colony actually work while carrying out his decrees.\n\n**What you start with.** A clearing near the middle of the map with the [Ministry](wiki:ministry) and its square, a [Depot](wiki:depot), the [Space Border](wiki:astroport), three [Hab domes](wiki:hab-dome), two [Heaters](wiki:heater), an [Ice quarry](wiki:ice-quarry) and a [Canteen](wiki:canteen) with some food. 5 Plutonians, 5 Kuipers and 8 ice. Heat is free for the whole first year.\n\n**You don't give orders to people.** You place buildings and flip a few switches; the colonists pick their own jobs, most urgent first: warm up, eat, build, haul, work.\n\n**A good first hour:**\n\n1. Put a second [Ice quarry](wiki:ice-quarry) on flat ground, inside a heater's reach but with the pit clear of the warm circle (heat melts ice).\n2. Build a [Mass Accretor](wiki:mass-accretor). It is the only thing that turns ice into planet, and the regime's figures start moving only once it runs.\n3. Add [Hab domes](wiki:hab-dome) before the beds run out: new colonists only arrive into free beds.\n4. Before the year's vote, build an [Ice Compressor](wiki:ice-compressor) and then an [Observatory](wiki:observatory), and keep it staffed. See [The Envious Tribunal](wiki:the-tribunal).\n\n**Decrees** arrive as cards while the colony keeps running. Read them: each one is aimed at something that works. See [Loyalty and decrees](wiki:loyalty-and-decrees).\n\n**Watch the top bar.** Stock, the two masses, loyalty, people and beds, and the alert icons: click an alert to jump to the problem. Hover anything for detail. F1 lists every key.\n\n**Before the first assembly**, the Ministry warns you if free heat is about to end. From then on everything warm burns [gas](wiki:gas). Prepare methane and a Gas Filling Plant in time.",
+      "id": "getting-started",
+      "image": null,
+      "name": "Getting started",
+      "order": 1,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Your first hours on Pluto: what you start with, what to build first, and what to watch."
+    },
+    {
+      "body": "Two peoples live on Pluto, mixed in every home and at every job. Nobody takes orders from you directly: each colonist picks the most urgent job it can do (warm up, eat, build, haul, work).\n\n![A Plutonian](img:char_plutonian.png)\n\n**Plutonians** are Pluto's natives: earnest, enthusiastic, and willing to believe anything the Leader says. How hard they work depends on their motivation, from 0.4 to 1.6 times the normal pace. Loyalty and propaganda raise it; a poster outside their bedroom window lowers it. Now and then one goes off to \"warm up\", or stops to shake its head at a Kuiper. Each Plutonian also costs the State a small Patriotic subsidy of ice every hour.\n\n![A Kuiper](img:char_kuiper.png)\n\n**Kuipers** drifted in from the Belt. The regime calls them the neighbourhood that must be cleared; in practice they are the colony's workforce. They work 1.5 times as fast, carry two blocks instead of one, and never cheer. About 60% of the newcomers on each [shuttle](wiki:shuttle) are Kuipers.\n\n![A Plutonian carrying an ice block](img:char_carrying.png)\n\n**Carrying.** Everything moves on someone's back: ice to sites and depots, cylinders to heaters, water to the tanks. A Plutonian carries one block, a Kuiper 2. A colonist who has to go and warm up puts its load down and picks it up again afterwards.\n\n![A frozen colonist](img:char_frozen.png)\n\n**Freezing.** Bones of water ice, blood of liquid nitrogen: out in the open they cool down. At zero warmth a colonist is frozen solid, walks at 50% of its speed and barely works. If nobody warms it in time, it dies. See [Cold and warmth](wiki:cold-and-warmth).\n\n**Beds and babies.** Newcomers and babies need a free bed. A baby is a child for 6 hours: it eats and sleeps but doesn't work.\n\n![One of the regime's people](img:char_leader.png)\n\n**The regime.** The Leader speaks through decrees, posters and broadcasts. His people do turn up in person: an orator stands in front of every rally, and his officials walk beside him when he visits the colony. They don't work, haul or build. See [Loyalty and decrees](wiki:loyalty-and-decrees).",
+      "id": "colonists",
+      "image": null,
+      "name": "Colonists",
+      "order": 2,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Plutonians and Kuipers: who they are, how they work, carry and freeze, and who speaks for the regime."
+    },
+    {
+      "body": "Colonists have nitrogen blood that only flows between 63 and 77 K. Pluto is 40 K. Out in the open they cool down, then freeze, and frozen too long, they die.\n\n**Warmth.** Every colonist has a warmth bar. It drains outside a warm area and refills at a [Heater](wiki:heater) or at home. Below 55% a colonist puts down what it is doing and heads for heat (it picks its load up again afterwards). At zero it is frozen: it barely moves or works. If nobody warms it in time, it dies.\n\n**Too far from heat.** Colonists refuse a job whose route strays more than 10 cells from warmth (a heated cell, a home door, a tunnel). A construction site out there says \"too far from any heat\", and the cursor warns before you place it. Put a heater or a [Warming Hut](wiki:warming-hut) near it first.\n\n**Heaters** warm a circle; its size depends on the difficulty (6 cells on Easy, 5 on Normal, 4 on Hard). The [Hot Heater](wiki:heater-hot) reaches further. Keep them off [quarries](wiki:ice-quarry) and [depots](wiki:depot): heat melts the ice it covers, and the placement ghost shows how much.\n\n**Homes.** [Hab domes](wiki:hab-dome) warm whoever sleeps in them. While heat is free, every home warms fully. Once heat is paid, a home without a lit heater warms only slowly, so [Heated hab domes](wiki:hab-dome-heated) and heaters nearby matter.\n\n**Seasons.** A year has four seasons. The Deep freeze is the coldest; the Haze season a little milder. The glacier margin recedes and grows back with them.\n\n**Cold waves** come once or twice a season and last a long time. Outside, warmth drains 1.6 times as fast. A staffed [Observatory](wiki:observatory) forecasts them. The cells near [the Wall](wiki:wall) are sheltered: there the cold is no worse than the season.\n\n**Tunnels.** [Ice tunnels](wiki:tunnel-ice) keep colonists warm on long walks without heating anything; [Plastic tunnels](wiki:tunnel-plastic) lose nothing at all.\n\nTip: press T for the temperature view.",
+      "id": "cold-and-warmth",
+      "image": null,
+      "name": "Cold and warmth",
+      "order": 3,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Pluto is 40 K. Heat is the layout puzzle: heaters, homes, tunnels and the Wall."
+    },
+    {
+      "body": "**Ice** is everything: building material, storage, and the stuff Pluto is made of. One block from a quarry is one ice. A Plutonian carries one block, a Kuiper two.\n\n**Where it comes from.** [Ice quarries](wiki:ice-quarry) cut it (the Confederation's Envy Tax takes 10% of every block), the [shuttle](wiki:shuttle) brings what is bought from the Belt, and the Leader sometimes sends a gift. Demolishing a building leaves ice piles that colonists carry back.\n\n**Where it goes.** Construction, the [Mass Accretor](wiki:mass-accretor), the [Melter](wiki:melter), the [Ice Compressor](wiki:ice-compressor), and a small Patriotic subsidy for every Plutonian, every hour.\n\n**Storage.** [Depots](wiki:depot) hold ice, cylinders and goods in one shared space. When every depot is full, the quarries stop. Building costs are paid from the depots, quarry stocks and piles of the settlement where you build.\n\n**Compressed ice.** The [Ice Compressor](wiki:ice-compressor) presses 5 blocks into one compressed block. The [Observatory](wiki:observatory) and the [Monument](wiki:monument) take only compressed blocks.\n\n**Mass.** Only the [Mass Accretor](wiki:mass-accretor) turns ice into planet. It keeps the depots' reserve of 6 ice untouched, takes the rest, and injects it into Pluto in batches of 20.\n\n**Two yardsticks.** The top bar shows two masses:\n\n- **Official mass**: the real mass plus the ice waiting in Accretors, inflated by every paper lie (+25% each), Star projectors and some decrees. It is measured against the regime's idea of a planet, and plans, quotas, ranks and votes all count in it.\n- **Real mass**: what is actually there, measured against a real planet. It is a very, very small percentage, shown with as many decimals as it takes to see it move.\n\nThe regime looks only at the first number. You can look at both.",
+      "id": "ice-and-mass",
+      "image": null,
+      "name": "Ice and mass",
+      "order": 4,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Ice builds everything and becomes planet. Two yardsticks measure it: the official mass and the real one."
+    },
+    {
+      "body": "**Free heat ends.** In the first year heat is free. At the first assembly of the Tribunal, if the Capital has methane within reach, the Leader's subsidy ends and from then on heaters, warm homes, the Melter, the Algae tanks, the Compressor and the Accretor burn **gas cylinders**. The Ministry warns you 50 hours before, and every consumer gets one last free cylinder. With no methane in reach, heat stays free.\n\n**The chain:**\n\n1. A [Methane Scraper](wiki:methane-scraper) on methane ground cuts [methane](wiki:methane). Press E to see where it is.\n2. A [Gas Filling Plant](wiki:gas-filling-plant) fills empty cylinders with it.\n3. Haulers bring full [cylinders](wiki:fuel) to the consumers and take the empties back to the plant.\n\nEach building holds a couple of cylinders. Out of gas, it goes dark: a heater stops warming, a dome stops heating, a machine waits.\n\n**Cylinders wear out.** Each fill may break one. New empties come from the start stock, the [Plastics Works](wiki:plastics-works) (the shells recipe), the *Confederation cylinders* favour, and a few with every [shuttle](wiki:shuttle) while the colony is short.\n\n**The fuel budget.** Full cylinders are shared out between three budgets: **Living** (heaters, heated homes, the Warming Hut, the Melter, the Algae tanks), **Industry** (the Accretor, the Compressor) and **Transport** (garages and the bus). The share furthest below its target is served first, nearest consumer first. When free heat ends, the Leader's decree sets his official shares: obey and run his, or declare his and run yours, with the gap an audit risk.\n\n**Tips.** Save ice for scrapers and a filling plant before the first assembly. The [Insulated hut](wiki:hab-dome-heated-insulated) halves a home's gas. Switch off the machines you don't need (they have a pause switch); homes and heaters don't, on purpose.",
+      "id": "gas",
+      "image": null,
+      "name": "Gas",
+      "order": 5,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Once free heat ends, every heater, warm home and machine burns gas cylinders. Methane, bottling and the fuel budget."
+    },
+    {
+      "body": "**Hunger.** Colonists get hungry over time and go to a [Canteen](wiki:canteen) at 50% hunger. Very hungry colonists work slower and the colony loses loyalty; starving ones ask for a transfer and leave on the [shuttle](wiki:shuttle). If they can't leave (no Space Border, or the border closed by decree), they starve.\n\n**The free ration.** Every canteen gets 6 free portions an hour from the State, up to 48. That is enough for a small colony. Past that you need the food chain.\n\n**The food chain:**\n\n1. A [Melter](wiki:melter) melts ice blocks into [water barrels](wiki:water).\n2. [Algae tanks](wiki:algae-tank) turn water into [algae paste](wiki:paste), the Patriotic Ration.\n3. The [Canteen](wiki:canteen) serves a meal of one paste and one water as 12 portions.\n\nThe build bar greys each step until the one before exists.\n\n**Water only under a roof.** A barrel left in an unheated building freezes back into ice at dawn. Depots refuse water. The [Water Store](wiki:water-store) keeps 96 barrels and they never freeze; the Melter, the tanks and the canteen keep their own.\n\n**Tips.** Build the chain close together, with heat: food workers get cold too. Once heat is paid, the Melter and the tanks burn a little gas.",
+      "id": "water-and-food",
+      "image": null,
+      "name": "Water and food",
+      "order": 6,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Hunger, the canteen, the free ration, and the chain from ice to water to algae paste."
+    },
+    {
+      "body": "**Settlements.** The colony is one or more settlements, each a circle around its seat. Nothing may be built outside every circle (press B for the settlements view). The Capital is the circle around the [Ministry](wiki:ministry).\n\n**A branch is a gift.** Never in the first year, the Leader may reward you with a second settlement (and later more). You choose where the [Branch Ministry](wiki:branch-ministry) goes, at least a little away from the others. It comes with a few pioneers from the Capital, a depot, a heater, some ice and cylinders.\n\n**Everything is local.** Colonists belong to the settlement where they sleep, and work, haul and warm up only there. A construction site is paid from its own settlement's depots. Decree costs, debt, imports and gifts are the Capital's.\n\n**Convoys.** Each [State Garage](wiki:state-garage) houses one [convoy](wiki:convoy) and can run one route to a garage in another settlement. In the inspector you set what to send and what to bring back. Haulers fill the bay; the convoy leaves when loaded or after a wait, and takes the gas for the whole round trip from its home garage. The [Big State Garage](wiki:state-garage-big) carries more.\n\n**The snow bus.** A [Snow Bus Depot](wiki:bus-depot) keeps a heated [bus](wiki:snow-bus). Give it a route to another bus depot and the number of colonists to move; they warm up on the way.\n\n**Gas in a branch.** A branch with no methane in reach keeps free heat until its first convoy arrives. After that, its convoys are how it gets cylinders.",
+      "id": "settlements-and-transport",
+      "image": null,
+      "name": "Settlements and transport",
+      "order": 7,
+      "section": "mechanics",
+      "spoiler": true,
+      "stats": [],
+      "summary": "Branch settlements, local stock, State convoys and the snow bus."
+    },
+    {
+      "body": "**Loyalty** is the Leader's favour, shown as a percentage. It slowly decays every hour. At zero you are reassigned, and the game is over.\n\n**Gains:** obeying decrees, propaganda near where Plutonians pass, [Monuments](wiki:monument), rallies, homes with a view of the regime. **Losses:** refusing decrees, missed quotas, audits, hunger. The difficulty only changes how hard the losses hit.\n\n**Decrees** arrive every so often as a card while the colony keeps running. Each one targets something that works. You choose how to carry it out:\n\n- **Obey**: loyalty rises; the decree's real damage happens.\n- **Obey on paper**: nothing happens, for now. You get one paper lie.\n- **Refuse**: the colony is protected; loyalty falls.\n- Some decrees have an absurd middle way of their own.\n\nIf you don't answer in time, the Ministry signs it on paper for you. Every decree and its answers are in the Decrees section.\n\n**Paper lies** inflate the official mass (+25% each), which helps with quotas and plans. But at the end of each reporting period (5 hours) every lie is a chance of an **audit** (4% per lie). An audit costs 15 loyalty, enforces for real every on-paper decree that still applies, and wipes the lies. High loyalty eases audits; [Listening antennas](wiki:antenna) cut the chance.\n\n**Quotas.** Each reporting period the official mass must grow by a set amount. Missing it costs 5 loyalty.\n\n**Favours.** The Ministry sells favours for loyalty: extra seats on the shuttle, a shipment of ice, overtime, losing a file (one lie less), writing off debt, gas cylinders, lobbying the Tribunal, bonds. You can never pay below 40% loyalty.\n\n**Propaganda.** Banners, posters, billboards and snowmen inspire passing Plutonians (they work harder) and add loyalty, up to a cap per hour. Posters and billboards nag the Plutonians who live near them.\n\n**Ranks.** Your rank grows with the best official mass ever reported, from Clerk upwards, and is never lost. Each rank brings a perk.",
+      "id": "loyalty-and-decrees",
+      "image": null,
+      "name": "Loyalty and decrees",
+      "order": 8,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "The Leader's favour, his decrees, and the three ways to carry them out: obey, obey on paper, or refuse. Paper lies and audits."
+    },
+    {
+      "body": "The Human Confederation's law copies an old list of what counts as a planet. Only the **Envious Tribunal** can change Pluto's status, and it meets once a year.\n\n**The plan.** Each year has a plan with official-mass goals, plus what the assembly wants. The Plan tab of the ledger (P) lists every check, and the top bar's Tribunal chip shows how the vote stands now.\n\n**What it may want:**\n\n- the year's **official mass**;\n- open, staffed **[Observatories](wiki:observatory)**;\n- **[Monuments](wiki:monument)**;\n- **no debt** (bonds count as debt).\n\nA row not asked for this year doesn't vote.\n\n**If something is missing**, the Tribunal won't even vote (\"Jealous\") and Pluto drops one status.\n\n**If everything is there**, a **purity audit** comes first: each paper lie is found with a chance of 30%, and one lie found sinks the vote. Pass it, and the vote moves Pluto up one status. Each status brings a perk. A lost vote is never a game over: there is always next year.\n\n**The planets vote too.** Each row has planets for flavour: mass (Earth, Mercury), Observatory (Mars), monuments (Saturn), no debt (Venus), lies (Jupiter). Uranus abstains, Neptune sides with the winners, and Eris votes no and isn't counted. See it all in the Solar System chart (O).\n\n**Tips.** Keep the Observatory staffed well before the assembly (there is an alert when it isn't). Lose a few files before the vote rather than after. The *Lobby the Tribunal* favour puts the assembly off by an hour, once a year.",
+      "id": "the-tribunal",
+      "image": null,
+      "name": "The Envious Tribunal",
+      "order": 9,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Once a year the Envious Tribunal meets and may vote on Pluto's status. What it wants and how the vote works."
+    },
+    {
+      "body": "**Debt** is ice owed to the Confederation. It comes from decree costs your depots can't pay. While Pluto owes, the ice bought from the Belt goes to the creditors, and 1 ice leaves the depots every hour. Past 12 ice owed, an audit comes.\n\n**Patriotic Bonds** (a favour, from Year 2): ice now, repaid with 25% interest after 50 hours. One at a time; the Confederation is the only buyer. They count as debt for the [Tribunal](wiki:the-tribunal).\n\n**The rating.** At each assembly the Confederation's agency grades Pluto from AAA down to C, by how much it owes and how many paper lies it carries. Each grade down makes the next bond dearer; at C nobody buys. The regime grades itself AAA+.\n\n**Default.** At 90 ice owed Pluto defaults: half the Capital's ice is seized, the grade falls to C, and the Leader calls a rally for Default Day. It is never a game over.\n\n**Getting out.** Feed the depots so the hourly repayment never starves your sites, and use the *Write off debt* favour when loyalty is high. Very high loyalty also makes the Leader forgive part of the debt now and then.\n\n**Tips.** A bond is a good bridge before a big build, not a way of life. Repay before the assembly if the Tribunal asks for no debt.",
+      "id": "debt-and-bonds",
+      "image": null,
+      "name": "Debt and bonds",
+      "order": 10,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Ice owed to the Confederation, Patriotic Bonds, the credit rating and default."
+    },
+    {
+      "body": "**Why are my colonists frozen?**\n\"A colonist froze solid.\" They worked or walked too far from heat. Put [Heaters](wiki:heater) near the work and homes near the heaters, and a [Warming Hut](wiki:warming-hut) or [tunnel](wiki:tunnel-ice) on long walks. Frozen colonists die if nobody warms them, so act fast. Watch out for cold waves. See [Cold and warmth](wiki:cold-and-warmth).\n\n**Why does a site say \"too cold\" / \"too far from any heat\"?**\nColonists won't walk a route that strays more than 10 cells from warmth. Build a heater near the site first.\n\n**Why is ice not arriving?**\nCheck the alerts. \"Site: waiting for ice... Depots empty\": the settlement has no ice to spare (sites are paid from their own settlement's depots). \"Nobody free\": everyone is busy, cold or cheering. \"Nobody can reach the site\": leave a way in. A quarry that says \"full, nobody to haul\" needs free haulers or room in a depot.\n\n**Why have my quarries stopped?**\n\"Depots full: quarries have stopped.\" Build a [Depot](wiki:depot) or feed a [Mass Accretor](wiki:mass-accretor).\n\n**Why is my ice melting?**\n\"Heaters melt quarry ice / stored ice.\" A heater's circle covers part of a quarry or depot. Move it a few cells away; the placement ghost shows the melt.\n\n**Why does nobody new arrive?**\n\"No free beds, no new colonists.\" Arrivals only step off into free beds, and births need one too. Build [Hab domes](wiki:hab-dome).\n\n**Why is Pluto gaining no mass?**\n\"Ice becomes planet only in a Mass Accretor.\" Build one, and make sure the depots hold more than their reserve of 6 ice, or the Accretor gets nothing.\n\n**Why can't I build the Gas Filling Plant / Canteen / Water Store?**\n\"Nothing feeds it yet.\" Each step of a chain needs the one before: a [Methane Scraper](wiki:methane-scraper) before the plant, a [Melter](wiki:melter) before the tanks and the Water Store, the [Algae tanks](wiki:algae-tank) before the canteen.\n\n**Why does an Observatory or Monument site never finish?**\n\"Needs compressed ice.\" They are built only from compressed blocks: build an [Ice Compressor](wiki:ice-compressor).\n\n**Why did my heaters go dark?**\nOut of gas, or switched off by a decree. Once free heat ends, everything warm burns cylinders. See [Gas](wiki:gas).\n\n**My colonists are hungry.**\n\"The canteen needs paste and water.\" The free ration covers a small colony only. See [Water and food](wiki:water-and-food).\n\n**Why won't the Tribunal vote?**\n\"The Tribunal won't vote without a staffed Observatory.\" Or the year's mass or another want is missing. See [The Envious Tribunal](wiki:the-tribunal).\n\n**Loyalty keeps falling.**\nIt decays slowly every hour, and refusals, audits, missed quotas and hunger take more. Obey the cheap decrees, build propaganda where Plutonians pass, and see [Loyalty and decrees](wiki:loyalty-and-decrees).\n\n**Something strange just happened.**\nPluto has surprises. The Ministry will tell you what to do.",
+      "id": "faq",
+      "image": null,
+      "name": "FAQ",
+      "order": 11,
+      "section": "mechanics",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Stuck? The game's warnings, explained."
+    },
+    {
+      "body": "The heart of every layout. Colonists inside its circle warm up and stay at work; outside it they lose warmth and eventually freeze. The radius depends on the difficulty. Keep it a few cells off [Ice quarries](wiki:ice-quarry) and [Depots](wiki:depot): heat melts the ice it touches. Heat is free at first; later every heater burns [gas cylinders](wiki:fuel).\n\n**Related:** [Hot Heater](wiki:heater-hot), [Gas cylinders](wiki:fuel)",
+      "category": "Homes & heat",
+      "id": "heater",
+      "image": "heater.png",
+      "name": "Heater",
+      "order": 3,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Homes & heat"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        },
+        {
+          "label": "Heat radius",
+          "value": "5 cells (Easy 6, Hard 4)"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.1 cylinder an hour; holds 2; Living share"
+        },
+        {
+          "label": "Upgrades to",
+          "value": "[Hot Heater](wiki:heater-hot)"
+        }
+      ],
+      "summary": "Warms the area to a tropical 65 K."
+    },
+    {
+      "body": "Beds for four. Colonists sleep and warm up inside, and new colonists only arrive (or are born) into free beds. While heat is free a dome warms its people fully; once heat must be paid, a plain dome warms them at only 15% of the speed. Keep a [Heater](wiki:heater) nearby, or move to [Heated hab domes](wiki:hab-dome-heated).",
+      "category": "Homes & heat",
+      "id": "hab-dome",
+      "image": "hab_dome.png",
+      "name": "Hab dome",
+      "order": 4,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Homes & heat"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 2 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        },
+        {
+          "label": "Beds",
+          "value": "4"
+        }
+      ],
+      "summary": "Beds for 4, warm inside."
+    },
+    {
+      "body": "Eight beds and a gas heater of its own. While lit it warms its residents at full speed and also the street around its door. It burns a [gas cylinder](wiki:fuel) like a heater does, so it needs deliveries once heat is paid. Upgrades to the [Insulated hut](wiki:hab-dome-heated-insulated).\n\n**Related:** [Insulated hut](wiki:hab-dome-heated-insulated), [Gas cylinders](wiki:fuel)",
+      "category": "Homes & heat",
+      "id": "hab-dome-heated",
+      "image": "hab_dome_heated.png",
+      "name": "Heated hab dome",
+      "order": 6,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Homes & heat"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 2 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "5 ice"
+        },
+        {
+          "label": "Beds",
+          "value": "8"
+        },
+        {
+          "label": "Warms outside",
+          "value": "2 cells around the door, while lit"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.1 cylinder an hour; holds 2; Living share"
+        },
+        {
+          "label": "Upgrades to",
+          "value": "[Insulated hut](wiki:hab-dome-heated-insulated)"
+        }
+      ],
+      "summary": "Beds for 8, own gas heater."
+    },
+    {
+      "body": "A [Heated hab dome](wiki:hab-dome-heated) with plastic insulation: same eight beds, half the gas. The upgrade pays for itself in a colony that burns a lot of cylinders on homes.\n\n**Related:** [Heated hab dome](wiki:hab-dome-heated), [Gas cylinders](wiki:fuel)",
+      "category": "Homes & heat",
+      "id": "hab-dome-heated-insulated",
+      "image": "hab_dome_heated_insulated.png",
+      "name": "Insulated hut",
+      "order": 7,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 2 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice + 2 plastic panels"
+        },
+        {
+          "label": "Beds",
+          "value": "8"
+        },
+        {
+          "label": "Warms outside",
+          "value": "2 cells around the door, while lit"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.05 cylinder an hour; holds 2; Living share"
+        },
+        {
+          "label": "Upgrade of",
+          "value": "[Heated hab dome](wiki:hab-dome-heated)"
+        }
+      ],
+      "summary": "Beds for 8, half the gas."
+    },
+    {
+      "body": "An upgrade of the [Heater](wiki:heater), done in place from the inspector. It reaches further than any difficulty's Heater and burns half as much gas again. Worth it where one wide circle saves building two.\n\n**Related:** [Heater](wiki:heater), [Gas cylinders](wiki:fuel)",
+      "category": "Homes & heat",
+      "id": "heater-hot",
+      "image": "heater_hot.png",
+      "name": "Hot Heater",
+      "order": 22,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice + 1 plastic panels"
+        },
+        {
+          "label": "Heat radius",
+          "value": "8 cells (Easy 9, Hard 7)"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.15 cylinder an hour; holds 2; Living share"
+        },
+        {
+          "label": "Upgrade of",
+          "value": "[Heater](wiki:heater)"
+        }
+      ],
+      "summary": "Wider warm circle, more gas."
+    },
+    {
+      "body": "A tiny heater for the long walk between the colony and a far quarry or scraper. Its small circle does not change with the difficulty, and it burns a quarter of a heater's gas. Put one every so often along a route so nobody freezes halfway.\n\n**Related:** [Gas cylinders](wiki:fuel)",
+      "category": "Homes & heat",
+      "id": "warming-hut",
+      "image": "warming_hut.png",
+      "name": "Warming Hut",
+      "order": 23,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Homes & heat"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        },
+        {
+          "label": "Heat radius",
+          "value": "2 cells"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.025 cylinder an hour; holds 1; Living share"
+        }
+      ],
+      "summary": "Warmth two cells around it, on the long walk. A quarter of a heater's gas."
+    },
+    {
+      "body": "A covered walkway one cell wide, painted by dragging. Inside, warmth drains far slower than in the open, and cold waves bite no harder than the season. Tunnels don't warm anyone up, but tunnel cells count as warm when colonists judge whether a job is too far from heat.\n\n**Related:** [Plastic tunnel](wiki:tunnel-plastic)",
+      "category": "Homes & heat",
+      "id": "tunnel-ice",
+      "image": "tunnel_ice.png",
+      "name": "Ice tunnel",
+      "order": 24,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Homes & heat"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        },
+        {
+          "label": "Effect",
+          "value": "warmth drains at 15% of the open air's rate inside"
+        },
+        {
+          "label": "Upgrades to",
+          "value": "[Plastic tunnel](wiki:tunnel-plastic)"
+        }
+      ],
+      "summary": "A long igloo: colonists lose little warmth inside."
+    },
+    {
+      "body": "The [Ice tunnel](wiki:tunnel-ice) lined with plastic: no warmth is lost inside at all. Upgrade existing tunnels from the inspector, or paint new ones once a [Plastics Works](wiki:plastics-works) stands.\n\n**Related:** [Plastics Works](wiki:plastics-works), [Ice tunnel](wiki:tunnel-ice)",
+      "category": "Homes & heat",
+      "id": "tunnel-plastic",
+      "image": "tunnel_plastic.png",
+      "name": "Plastic tunnel",
+      "order": 25,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Homes & heat"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice + 1 plastic panels"
+        },
+        {
+          "label": "Effect",
+          "value": "warmth drains at 0% of the open air's rate inside"
+        },
+        {
+          "label": "Upgrade of",
+          "value": "[Ice tunnel](wiki:tunnel-ice)"
+        },
+        {
+          "label": "Needs first",
+          "value": "[Plastics Works](wiki:plastics-works)"
+        }
+      ],
+      "summary": "Lined with plastic: no warmth lost."
+    },
+    {
+      "body": "Where everything starts. Up to three workers cut ice blocks into the quarry's stock; when the stock is full, work stops until haulers carry it to a [Depot](wiki:depot). Kuipers cut faster than Plutonians. A quarry touching the glacier margin or a water-ice mountain cuts 25% more. Keep heaters off the pit: half the pit inside a warm circle loses about half its cut to melting.\n\n**Related:** [Ice](wiki:ice)",
+      "category": "Raw materials",
+      "id": "ice-quarry",
+      "image": "ice_quarry.png",
+      "name": "Ice quarry",
+      "order": 108,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Raw materials"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice"
+        },
+        {
+          "label": "Workers",
+          "value": "3"
+        },
+        {
+          "label": "Holds",
+          "value": "6 blocks waiting for haulers"
+        },
+        {
+          "label": "Makes",
+          "value": "[Ice](wiki:ice)"
+        },
+        {
+          "label": "Speed",
+          "value": "1 block per 90 s of work (0.667 an hour per worker, x the ground's yield; Kuipers x1.5)"
+        },
+        {
+          "label": "Effect",
+          "value": "+25% beside the glacier margin or a water-ice mountain; 10% of the ice cut goes to the Confederation (the Envy Tax)"
+        }
+      ],
+      "summary": "3 workers cut ice. Kuipers cut faster."
+    },
+    {
+      "body": "Cuts methane blocks from methane ground (it may even stand on methane peaks and steep slopes). The cursor shows the ground's yield; below 55% it can't be placed. Methane is only useful once a [Gas Filling Plant](wiki:gas-filling-plant) bottles it. Methane is usually further out than ice, so plan heat along the way.\n\n**Related:** [Methane](wiki:methane)",
+      "category": "Raw materials",
+      "id": "methane-scraper",
+      "image": "methane_scraper.png",
+      "name": "Methane Scraper",
+      "order": 110,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Raw materials"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice"
+        },
+        {
+          "label": "Workers",
+          "value": "3"
+        },
+        {
+          "label": "Holds",
+          "value": "6 blocks waiting for haulers"
+        },
+        {
+          "label": "Makes",
+          "value": "[Methane](wiki:methane)"
+        },
+        {
+          "label": "Speed",
+          "value": "1 block per 60 s of work (1 an hour per worker, x the ground's yield)"
+        }
+      ],
+      "summary": "3 workers scrape methane. Build on methane ground."
+    },
+    {
+      "body": "Rakes tholin, the red crust, from tholin dust. Like the scraper, it needs enough tholin under its footprint (the cursor shows the yield). Tholin's only use is the [Plastics Works](wiki:plastics-works).\n\n**Related:** [Tholin](wiki:tholin)",
+      "category": "Raw materials",
+      "id": "tholin-rake",
+      "image": "tholin_rake.png",
+      "name": "Tholin Rake",
+      "order": 120,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Raw materials"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice"
+        },
+        {
+          "label": "Workers",
+          "value": "3"
+        },
+        {
+          "label": "Holds",
+          "value": "6 blocks waiting for haulers"
+        },
+        {
+          "label": "Makes",
+          "value": "[Tholin](wiki:tholin)"
+        },
+        {
+          "label": "Speed",
+          "value": "1 block per 60 s of work (1 an hour per worker, x the ground's yield)"
+        }
+      ],
+      "summary": "3 workers rake tholin. Build on tholin dust."
+    },
+    {
+      "body": "Houses one State convoy, available once there is a second settlement to drive to. Set its route once in the inspector: what to send to the other garage and what to bring back. Haulers fill its bay; the [convoy](wiki:convoy) leaves when loaded or after a wait. Its gas tank fills even while heat is free.\n\n**Related:** [Big State Garage](wiki:state-garage-big), [Gas cylinders](wiki:fuel)",
+      "category": "Storage & transport",
+      "id": "state-garage",
+      "image": "state_garage.png",
+      "name": "State Garage",
+      "order": 212,
+      "section": "buildings",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Storage & transport"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Gas",
+          "value": "2 cylinders per 100 cells of route, there and back; holds 4; Transport share"
+        },
+        {
+          "label": "Convoy load",
+          "value": "20 blocks (or 10 cylinders)"
+        },
+        {
+          "label": "Upgrades to",
+          "value": "[Big State Garage](wiki:state-garage-big)"
+        },
+        {
+          "label": "Needs first",
+          "value": "a second settlement"
+        }
+      ],
+      "summary": "One State convoy: 20 blocks a trip. Burns gas."
+    },
+    {
+      "body": "Keeps a heated snow bus with eight seats. Give it a route to another Snow Bus Depot and an order of how many colonists to move; riders warm up on the way and belong to the far settlement when they get off. Like the garage, it needs a second settlement first.\n\n**Related:** [Gas cylinders](wiki:fuel)",
+      "category": "Storage & transport",
+      "id": "bus-depot",
+      "image": "bus_depot.png",
+      "name": "Snow Bus Depot",
+      "order": 213,
+      "section": "buildings",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Storage & transport"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Gas",
+          "value": "2 cylinders per 100 cells of route, there and back; holds 4; Transport share"
+        },
+        {
+          "label": "Bus seats",
+          "value": "8"
+        },
+        {
+          "label": "Needs first",
+          "value": "a second settlement"
+        }
+      ],
+      "summary": "A heated bus: 8 colonists between settlements."
+    },
+    {
+      "body": "An upgrade of the [State Garage](wiki:state-garage) for plastic: the convoy carries half as much again per trip.\n\n**Related:** [State Garage](wiki:state-garage), [Gas cylinders](wiki:fuel)",
+      "category": "Storage & transport",
+      "id": "state-garage-big",
+      "image": "state_garage_big.png",
+      "name": "Big State Garage",
+      "order": 214,
+      "section": "buildings",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice + 3 plastic panels"
+        },
+        {
+          "label": "Gas",
+          "value": "2 cylinders per 100 cells of route, there and back; holds 4; Transport share"
+        },
+        {
+          "label": "Convoy load",
+          "value": "30 blocks (or 15 cylinders)"
+        },
+        {
+          "label": "Upgrade of",
+          "value": "[State Garage](wiki:state-garage)"
+        },
+        {
+          "label": "Needs first",
+          "value": "a second settlement"
+        }
+      ],
+      "summary": "Longer convoy: 30 blocks a trip."
+    },
+    {
+      "body": "Shared storage for ice blocks, cylinders and goods, never water (it would freeze). Haulers reserve room before setting off, so with every depot full the quarries stop. A heater too close melts stored ice each dawn. The [Big Depot](wiki:depot-large) holds more for its price.\n\n**Related:** [Ice](wiki:ice), [Gas cylinders](wiki:fuel), [Empty cylinders](wiki:cylinder-empty), [Methane](wiki:methane), [Tholin](wiki:tholin), [Plastic panels](wiki:plastic), [Patriotic Ration](wiki:paste), [Ice beams](wiki:beam)",
+      "category": "Storage & transport",
+      "id": "depot",
+      "image": "depot.png",
+      "name": "Depot",
+      "order": 226,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Storage & transport"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        },
+        {
+          "label": "Holds",
+          "value": "58 blocks of anything but water"
+        },
+        {
+          "label": "Effect",
+          "value": "heaters nearby melt 0.4 ice a dawn x the share of the depot they warm"
+        }
+      ],
+      "summary": "Stores 58: ice blocks, cylinders, goods. No water: it would freeze."
+    },
+    {
+      "body": "The bigger [Depot](wiki:depot): more blocks per ice spent, same rules. No water, and keep heaters away.\n\n**Related:** [Ice](wiki:ice), [Gas cylinders](wiki:fuel), [Empty cylinders](wiki:cylinder-empty), [Methane](wiki:methane), [Tholin](wiki:tholin), [Plastic panels](wiki:plastic), [Patriotic Ration](wiki:paste), [Ice beams](wiki:beam)",
+      "category": "Storage & transport",
+      "id": "depot-large",
+      "image": "depot_large.png",
+      "name": "Big Depot",
+      "order": 227,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Storage & transport"
+        },
+        {
+          "label": "Size",
+          "value": "5 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice"
+        },
+        {
+          "label": "Holds",
+          "value": "96 blocks of anything but water"
+        },
+        {
+          "label": "Effect",
+          "value": "heaters nearby melt 0.4 ice a dawn x the share of the depot they warm"
+        }
+      ],
+      "summary": "Stores 96: ice blocks, cylinders, goods. No water: it would freeze."
+    },
+    {
+      "body": "A covered, temperature-controlled store: the only place spare water barrels never freeze. Build one once a [Melter](wiki:melter) runs, close to the [Algae tanks](wiki:algae-tank) and the [Canteen](wiki:canteen).\n\n**Related:** [Melter](wiki:melter), [Water barrels](wiki:water)",
+      "category": "Storage & transport",
+      "id": "water-store",
+      "image": "water_store.png",
+      "name": "Water Store",
+      "order": 228,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Storage & transport"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        },
+        {
+          "label": "Holds",
+          "value": "96 water barrels"
+        },
+        {
+          "label": "Needs first",
+          "value": "[Melter](wiki:melter)"
+        }
+      ],
+      "summary": "Temperature-controlled: holds 96 water barrels, and they never freeze."
+    },
+    {
+      "body": "Fills empty cylinders with methane, one every few seconds. It has an IN door for methane and empties and an OUT door for full cylinders. Each fill may wear a cylinder out, so the colony's stock of empties slowly shrinks: watch it. Its inspector lists which consumers get gas next, and why.\n\n**Related:** [Methane Scraper](wiki:methane-scraper), [Methane](wiki:methane), [Empty cylinders](wiki:cylinder-empty), [Gas cylinders](wiki:fuel)",
+      "category": "Industry",
+      "id": "gas-filling-plant",
+      "image": "gas_filling_plant.png",
+      "name": "Gas Filling Plant",
+      "order": 311,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Industry"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice"
+        },
+        {
+          "label": "Holds",
+          "value": "4 of each input and output"
+        },
+        {
+          "label": "Takes",
+          "value": "[Methane](wiki:methane), [Empty cylinders](wiki:cylinder-empty)"
+        },
+        {
+          "label": "Makes",
+          "value": "[Gas cylinders](wiki:fuel)"
+        },
+        {
+          "label": "Speed",
+          "value": "1 cylinder filled per 10 s (6 an hour)"
+        },
+        {
+          "label": "Effect",
+          "value": "each fill wears out the cylinder with a 3% chance"
+        },
+        {
+          "label": "Needs first",
+          "value": "[Methane Scraper](wiki:methane-scraper)"
+        }
+      ],
+      "summary": "Fills gas cylinders with methane."
+    },
+    {
+      "body": "Only with the *ice beams* experiment on. Fuses three ice blocks into an [ice beam](wiki:beam), which the prestige buildings then also cost. It stops by itself when enough beams wait in the stores.\n\n**Related:** [Ice](wiki:ice), [Ice beams](wiki:beam)",
+      "category": "Industry",
+      "id": "ice-workshop",
+      "image": "ice_workshop.png",
+      "name": "Ice Workshop",
+      "order": 316,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Industry"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Takes",
+          "value": "[Ice](wiki:ice)"
+        },
+        {
+          "label": "Makes",
+          "value": "[Ice beams](wiki:beam)"
+        },
+        {
+          "label": "Speed",
+          "value": "3 ice into 1 ice beam in 30 s (2 an hour)"
+        },
+        {
+          "label": "Effect",
+          "value": "stops while 12 beams wait in the stores"
+        }
+      ],
+      "summary": "Three ice blocks make a beam, for the prestige buildings."
+    },
+    {
+      "body": "Runs one recipe at a time, chosen in its inspector: panels (tholin into [plastic panels](wiki:plastic)) or shells (panels into new empty [gas cylinders](wiki:fuel)). Panels pay for the upgrades; shells replace the cylinders the Gas Filling Plant wears out. It has separate IN and OUT doors.\n\n**Related:** [Tholin Rake](wiki:tholin-rake), [Tholin](wiki:tholin), [Plastic panels](wiki:plastic), [Empty cylinders](wiki:cylinder-empty)",
+      "category": "Industry",
+      "id": "plastics-works",
+      "image": "plastics_works.png",
+      "name": "Plastics Works",
+      "order": 321,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Industry"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Holds",
+          "value": "4 of each input and output"
+        },
+        {
+          "label": "Takes",
+          "value": "[Tholin](wiki:tholin), [Plastic panels](wiki:plastic)"
+        },
+        {
+          "label": "Makes",
+          "value": "[Plastic panels](wiki:plastic), [Empty cylinders](wiki:cylinder-empty)"
+        },
+        {
+          "label": "Speed",
+          "value": "Panels: 2 tholin into 1 plastic panel in 20 s; Shells: 1 plastic panel into 2 empty cylinders in 20 s"
+        },
+        {
+          "label": "Needs first",
+          "value": "[Tholin Rake](wiki:tholin-rake)"
+        }
+      ],
+      "summary": "Tholin in, plastic panels and new gas cylinders out."
+    },
+    {
+      "body": "Presses five raw ice blocks into one compressed block. The [Observatory](wiki:observatory) and the [Monument](wiki:monument) are built only from compressed blocks. It takes only the ice above the depots' reserve, and burns a little gas per press once heat is paid. It has a pause switch.\n\n**Related:** [Ice](wiki:ice), [Gas cylinders](wiki:fuel)",
+      "category": "Industry",
+      "id": "ice-compressor",
+      "image": "ice_compressor.png",
+      "name": "Ice Compressor",
+      "order": 330,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Industry"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.2 cylinder per compressed block; holds 2; Industry share"
+        },
+        {
+          "label": "Takes",
+          "value": "[Ice](wiki:ice)"
+        },
+        {
+          "label": "Makes",
+          "value": "compressed ice blocks"
+        },
+        {
+          "label": "Speed",
+          "value": "5 ice into 1 compressed block in 15 s"
+        },
+        {
+          "label": "Effect",
+          "value": "a compressed block holds 5 ice and melts at 20% of the speed"
+        }
+      ],
+      "summary": "5 ice into one block. Monuments and Observatories need them."
+    },
+    {
+      "body": "Melts ice blocks into [water barrels](wiki:water). The first step of the food chain: Melter, then [Algae tanks](wiki:algae-tank), then [Canteen](wiki:canteen). Water left in an unheated building freezes back into ice at dawn, so keep the spare barrels in a [Water Store](wiki:water-store). Burns gas per barrel once heat is paid.\n\n**Related:** [Ice](wiki:ice), [Water barrels](wiki:water), [Gas cylinders](wiki:fuel)",
+      "category": "Food",
+      "id": "melter",
+      "image": "melter.png",
+      "name": "Melter",
+      "order": 415,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Food"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "3 ice"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.1 cylinder per barrel; holds 2; Living share"
+        },
+        {
+          "label": "Holds",
+          "value": "6 barrels"
+        },
+        {
+          "label": "Takes",
+          "value": "[Ice](wiki:ice)"
+        },
+        {
+          "label": "Makes",
+          "value": "[Water barrels](wiki:water)"
+        },
+        {
+          "label": "Speed",
+          "value": "1 ice into 1 water in 15 s (4 an hour)"
+        }
+      ],
+      "summary": "Melts ice into water. Keep spare barrels in a Water Store."
+    },
+    {
+      "body": "Two workers turn water barrels into algae paste, the Patriotic Ration. The tanks keep their own water from freezing. Needs a [Melter](wiki:melter) first, and burns a little gas per paste once heat is paid.\n\n**Related:** [Melter](wiki:melter), [Water barrels](wiki:water), [Patriotic Ration](wiki:paste), [Gas cylinders](wiki:fuel)",
+      "category": "Food",
+      "id": "algae-tank",
+      "image": "algae_tank.png",
+      "name": "Algae tanks",
+      "order": 417,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Food"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 2 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Workers",
+          "value": "2"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.05 cylinder per paste; holds 2; Living share"
+        },
+        {
+          "label": "Holds",
+          "value": "6 paste waiting for haulers"
+        },
+        {
+          "label": "Takes",
+          "value": "[Water barrels](wiki:water)"
+        },
+        {
+          "label": "Makes",
+          "value": "[Patriotic Ration](wiki:paste)"
+        },
+        {
+          "label": "Speed",
+          "value": "1 water barrel into 1 paste per 40 s of work (1.5 an hour per worker)"
+        },
+        {
+          "label": "Needs first",
+          "value": "[Melter](wiki:melter)"
+        }
+      ],
+      "summary": "Water in, paste out. The State's cuisine."
+    },
+    {
+      "body": "Hungry colonists come here to eat. One paste and one water barrel make a meal of several portions, and every canteen also gets a free state ration each hour, enough for a small colony. A growing colony needs the [Melter](wiki:melter) and [Algae tanks](wiki:algae-tank) feeding it. Very hungry colonists work slower, cost loyalty, and finally ask for a transfer.\n\n**Related:** [Algae tanks](wiki:algae-tank), [Patriotic Ration](wiki:paste), [Water barrels](wiki:water)",
+      "category": "Food",
+      "id": "canteen",
+      "image": "canteen.png",
+      "name": "Canteen",
+      "order": 418,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Food"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Takes",
+          "value": "[Patriotic Ration](wiki:paste), [Water barrels](wiki:water)"
+        },
+        {
+          "label": "Makes",
+          "value": "meals"
+        },
+        {
+          "label": "Speed",
+          "value": "1 paste + 1 water make a meal of 12 portions"
+        },
+        {
+          "label": "Effect",
+          "value": "a free state ration of 6 portions an hour (up to 48)"
+        },
+        {
+          "label": "Needs first",
+          "value": "[Algae tanks](wiki:algae-tank)"
+        }
+      ],
+      "summary": "Serves algae paste."
+    },
+    {
+      "body": "The orbital Wall, painted by dragging. Cells within its reach are sheltered from cold waves: there the cold is no worse than the season's. Wall blocks also screen ugly sights from the Leader's route when he visits. Colonists can't walk through it, so leave a [Wall gate](wiki:wall-gate) or a way round.",
+      "category": "The State",
+      "id": "wall",
+      "image": "wall.png",
+      "name": "The Wall",
+      "order": 500,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "The State"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        },
+        {
+          "label": "Effect",
+          "value": "cells within 2 are sheltered from cold waves"
+        }
+      ],
+      "summary": "The orbital Wall. Shelters from cold waves."
+    },
+    {
+      "body": "A Wall block that shelters a wider ring than a plain segment. Use it at corners and where colonists work outside for long.",
+      "category": "The State",
+      "id": "wall-tower",
+      "image": "wall_tower.png",
+      "name": "Watchtower",
+      "order": 501,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "The State"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "Effect",
+          "value": "cells within 3 are sheltered from cold waves"
+        }
+      ],
+      "summary": "Shelters more. The guards watch the Kuipers; the Kuipers wave back."
+    },
+    {
+      "body": "The only Wall block colonists can walk through. Officially closed; in practice everybody uses it. A Wall without gates turns a short walk into a long, cold one.",
+      "category": "The State",
+      "id": "wall-gate",
+      "image": "wall_gate.png",
+      "name": "Wall gate",
+      "order": 502,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "The State"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        },
+        {
+          "label": "Effect",
+          "value": "cells within 2 are sheltered from cold waves"
+        }
+      ],
+      "summary": "A way through the Wall. Officially closed."
+    },
+    {
+      "body": "The only building that turns ice into planet. Once the settlement's depots hold their reserve of 6 ice, haulers bring it the rest, straight from the quarries too; it compresses that ice slowly and injects it into Pluto's mass in batches. Ice waiting inside already counts in the official figure. If the alert says it got no ice, check that the depots hold more than the reserve and that haulers are free. Once heat is paid it burns gas per ice.\n\n**Related:** [Ice](wiki:ice), [Gas cylinders](wiki:fuel)",
+      "category": "The State",
+      "id": "mass-accretor",
+      "image": "mass_accretor.png",
+      "name": "Mass Accretor",
+      "order": 529,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "The State"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "4 ice"
+        },
+        {
+          "label": "With ice beams (experiment)",
+          "value": "+3 ice beams (not the first one)"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.05 cylinder per ice (0.15 an hour); holds 2; Industry share"
+        },
+        {
+          "label": "Takes",
+          "value": "[Ice](wiki:ice)"
+        },
+        {
+          "label": "Makes",
+          "value": "Pluto's mass"
+        },
+        {
+          "label": "Speed",
+          "value": "3 ice an hour, injected into Pluto in batches of 20"
+        },
+        {
+          "label": "Effect",
+          "value": "takes only the ice above the settlement's reserve of 6"
+        }
+      ],
+      "summary": "Turns ice into planet."
+    },
+    {
+      "body": "Built from compressed ice (an [Ice Compressor](wiki:ice-compressor) first). One astronomer must work in it: the Envious Tribunal won't vote without a staffed Observatory. While staffed it also forecasts cold waves. Put it near homes and heat so the post is never empty.",
+      "category": "The State",
+      "id": "observatory",
+      "image": "observatory.png",
+      "name": "Observatory",
+      "order": 531,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "The State"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "5 ice, as 1 compressed block"
+        },
+        {
+          "label": "With ice beams (experiment)",
+          "value": "+4 ice beams"
+        },
+        {
+          "label": "Workers",
+          "value": "1"
+        },
+        {
+          "label": "Effect",
+          "value": "the Envious Tribunal won't vote without a staffed one; forecasts cold waves while staffed"
+        }
+      ],
+      "summary": "Staffed, or the Tribunal won't vote."
+    },
+    {
+      "body": "Loyalty, carved in compressed ice. It gives a lump of loyalty when finished and a little more every hour, and inspires the Plutonians who pass within its reach. Later assemblies of the Tribunal want monuments too.",
+      "category": "The State",
+      "id": "monument",
+      "image": "monument.png",
+      "name": "Monument",
+      "order": 532,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "The State"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 4 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "10 ice, as 2 compressed blocks"
+        },
+        {
+          "label": "With ice beams (experiment)",
+          "value": "+6 ice beams"
+        },
+        {
+          "label": "Reach",
+          "value": "9 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "+5 loyalty once built, then +0.1 an hour"
+        }
+      ],
+      "summary": "Loyalty, carved in ice."
+    },
+    {
+      "body": "In practice it is decoration: it takes no workers and no input, and produces nothing you can count. It is, however, very patriotic.",
+      "category": "Propaganda",
+      "id": "cap-factory",
+      "image": "cap_factory.png",
+      "name": "Cap factory",
+      "order": 633,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "4 × 3 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        }
+      ],
+      "summary": "Makes caps. Officially."
+    },
+    {
+      "body": "The cheapest propaganda. A Plutonian who walks past is inspired for a while (works harder), and the banner adds a little loyalty each hour. All propaganda together has a cap per hour, so a hundred banners are not a hundred times better. Colonists walk through it.",
+      "category": "Propaganda",
+      "id": "banner",
+      "image": "banner.png",
+      "name": "Banner",
+      "order": 638,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        },
+        {
+          "label": "Reach",
+          "value": "4 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "+0.025 loyalty an hour while Plutonians pass it (all propaganda together: at most +0.5)"
+        }
+      ],
+      "summary": "Each one a little different, like the official figures."
+    },
+    {
+      "body": "Stronger than a banner and with a longer reach. But his eyes follow you: Plutonians who live within a few cells of a poster work a little slower. Hang it where people pass, not where they sleep.",
+      "category": "Propaganda",
+      "id": "leader-poster",
+      "image": "leader_poster.png",
+      "name": "Leader poster",
+      "order": 639,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        },
+        {
+          "label": "Reach",
+          "value": "5 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "+0.05 loyalty an hour while Plutonians pass it (all propaganda together: at most +0.5); Plutonians living within 6 cells work a little slower"
+        }
+      ],
+      "summary": "His eyes follow you. That is the point."
+    },
+    {
+      "body": "Each Listening antenna cuts the chance of a routine audit, up to a limit. Useful when the paper lies start piling up. It does nothing else, which is exactly what the regime likes.",
+      "category": "Propaganda",
+      "id": "antenna",
+      "image": "antenna.png",
+      "name": "Listening antenna",
+      "order": 640,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "6 ice"
+        },
+        {
+          "label": "Effect",
+          "value": "-10% audit chance each (at most -30%)"
+        }
+      ],
+      "summary": "Hear the auditors coming. Fewer audits."
+    },
+    {
+      "body": "Projects a bigger Pluto. Each Star projector within reach of a built [Observatory](wiki:observatory) adds a little to the official mass, up to a limit. The real mass doesn't notice.",
+      "category": "Propaganda",
+      "id": "projector",
+      "image": "projector.png",
+      "name": "Star projector",
+      "order": 641,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "8 ice"
+        },
+        {
+          "label": "Reach",
+          "value": "5 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "+2% official mass each within 5 cells of a built Observatory (at most +6%)"
+        }
+      ],
+      "summary": "Projects a bigger Pluto. The official mass counts it."
+    },
+    {
+      "body": "Propaganda with a smile: a little loyalty and inspiration, and it never nags anyone. A good choice next to homes.",
+      "category": "Propaganda",
+      "id": "snowman",
+      "image": "snowman.png",
+      "name": "Snowman in a cap",
+      "order": 642,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "1 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        },
+        {
+          "label": "Reach",
+          "value": "4 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "+0.03 loyalty an hour while Plutonians pass it (all propaganda together: at most +0.5)"
+        }
+      ],
+      "summary": "The only citizen who never complains."
+    },
+    {
+      "body": "Appears when the Leader announces a visit. Place facades facing his route, between the route and anything ugly (ice piles, quarries, frozen colonists): each facade he sees earns loyalty, each eyesore he sees costs some.",
+      "category": "Propaganda",
+      "id": "potemkin-facade",
+      "image": "potemkin_facade.png",
+      "name": "Potemkin facade",
+      "order": 643,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "2 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "1 ice"
+        }
+      ],
+      "summary": "Hides the truth from the Leader's route."
+    },
+    {
+      "body": "The strongest and widest-reaching propaganda piece. Like the poster, it nags: keep it away from homes, or the residents lose motivation.",
+      "category": "Propaganda",
+      "id": "billboard",
+      "image": "billboard.png",
+      "name": "Billboard",
+      "order": 644,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Propaganda"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 1 cells"
+        },
+        {
+          "label": "Cost",
+          "value": "2 ice"
+        },
+        {
+          "label": "Reach",
+          "value": "7 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "+0.1 loyalty an hour while Plutonians pass it (all propaganda together: at most +0.5); Plutonians living within 6 cells work a little slower"
+        }
+      ],
+      "summary": "Visible from orbit, says the Ministry of Visibility."
+    },
+    {
+      "body": "The Leader's gift of a second settlement: you choose where it goes, and it arrives with a few pioneers, a depot, a heater, some ice and cylinders. It has four beds and its own heater. Each settlement keeps its own stock and its own workers; [convoys](wiki:convoy) and the [snow bus](wiki:snow-bus) link them.\n\n**Related:** [Gas cylinders](wiki:fuel)",
+      "category": "Homes & heat",
+      "id": "branch-ministry",
+      "image": "branch_ministry.png",
+      "name": "Branch Ministry",
+      "order": 1009,
+      "section": "buildings",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "3 × 3 cells"
+        },
+        {
+          "label": "Beds",
+          "value": "4"
+        },
+        {
+          "label": "Warms outside",
+          "value": "2 cells around the door, while lit"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.1 cylinder an hour; holds 2; Living share"
+        }
+      ],
+      "summary": "The Leader's gift. Beds for 4 pioneers."
+    },
+    {
+      "body": "The Leader's thinking machine, a gift you have to place. While it runs it raises the official mass and loyalty, and it burns gas, served before anything else by law. Every year he orders a newer version, hungrier than the last. Switching it off costs loyalty.\n\n**Related:** [Gas cylinders](wiki:fuel)",
+      "category": "The State",
+      "id": "machine-hall",
+      "image": "machine_hall.png",
+      "name": "The Machine",
+      "order": 1019,
+      "section": "buildings",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "4 × 4 cells"
+        },
+        {
+          "label": "Gas (once heat is paid)",
+          "value": "0.5 / 0.8 / 1.2 / 1.6 cylinders an hour, more each version; holds 4; Industry share"
+        },
+        {
+          "label": "Effect",
+          "value": "official mass +10%, +15%, +20% per version while it runs; +0.15 loyalty an hour; switching it off costs 15"
+        }
+      ],
+      "summary": "The Leader's thinking machine. It burns gas."
+    },
+    {
+      "body": "Your office, built at the start. Lose it and you lose the colony. It is not a shelter: colonists warm up at heaters and homes, not here. Its square hosts the mandatory rallies.",
+      "category": "",
+      "id": "ministry",
+      "image": "ministry.png",
+      "name": "Ministry",
+      "order": 1034,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "5 × 4 cells"
+        }
+      ],
+      "summary": "Your office. Lose it, lose the colony."
+    },
+    {
+      "body": "The square in front of the Ministry, with a small heater at each corner that warms the square. Plutonians gather here for mandatory rallies.",
+      "category": "",
+      "id": "ministry-square",
+      "image": "ministry_square.png",
+      "name": "Ministry square",
+      "order": 1036,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "5 × 6 cells"
+        },
+        {
+          "label": "Heat radius",
+          "value": "2 cells"
+        }
+      ],
+      "summary": "For mandatory rallies."
+    },
+    {
+      "body": "The Space Border. The [shuttle](wiki:shuttle) lands here with new colonists and the ice bought from the Belt. Newcomers only step off into free beds; the rest fly back. Kuipers' papers take longer at the border than Plutonians'.",
+      "category": "",
+      "id": "astroport",
+      "image": "astroport.png",
+      "name": "Space Border (I.C.E.)",
+      "order": 1037,
+      "section": "buildings",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Build menu",
+          "value": "Not built by you"
+        },
+        {
+          "label": "Size",
+          "value": "5 × 3 cells"
+        },
+        {
+          "label": "Effect",
+          "value": "1.5 ice an hour bought from the Belt, flown in by the shuttle"
+        }
+      ],
+      "summary": "Shuttles land here. Kuipers' papers stamped in triplicate."
+    },
+    {
+      "body": "**Comes from:** Cut at the quarries; Imported from the Belt; The Leader's gifts.\n\n**Goes to:** Fed to the Mass Accretor; Built with; Patriotic subsidies; Melted.",
+      "id": "ice",
+      "image": null,
+      "name": "Ice",
+      "order": 0,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Ice quarry](wiki:ice-quarry)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Melter](wiki:melter), [Ice Workshop](wiki:ice-workshop), [Mass Accretor](wiki:mass-accretor), [Ice Compressor](wiki:ice-compressor)"
+        },
+        {
+          "label": "Builds",
+          "value": "(every building)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        },
+        {
+          "label": "Compressed blocks",
+          "value": "5 ice each; made by [Ice Compressor](wiki:ice-compressor); the only way to build [Observatory](wiki:observatory), [Monument](wiki:monument)"
+        }
+      ],
+      "summary": "Builds everything. Becomes planet."
+    },
+    {
+      "body": "**Comes from:** Scraped.\n\n**Goes to:** Bottled into cylinders.",
+      "id": "methane",
+      "image": null,
+      "name": "Methane",
+      "order": 1,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Methane Scraper](wiki:methane-scraper)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Gas Filling Plant](wiki:gas-filling-plant)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "Scraped from frost; bottled into cylinders."
+    },
+    {
+      "body": "**Comes from:** Filled; Granted by the Ministry.\n\n**Goes to:** Burned for living; Burned by industry; Burned by transport; Worn out and scrapped.",
+      "id": "fuel",
+      "image": null,
+      "name": "Gas cylinders",
+      "order": 2,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Gas Filling Plant](wiki:gas-filling-plant)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Heater](wiki:heater), [Heated hab dome](wiki:hab-dome-heated), [Insulated hut](wiki:hab-dome-heated-insulated), [Melter](wiki:melter), [Algae tanks](wiki:algae-tank), [Hot Heater](wiki:heater-hot), [Warming Hut](wiki:warming-hut), [Mass Accretor](wiki:mass-accretor), [Ice Compressor](wiki:ice-compressor)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "Burned for heat, industry and transport."
+    },
+    {
+      "body": "**Comes from:** Burned empty: living; Burned empty: industry; Burned empty: transport; Made from plastic; Shipped by the Confederation.\n\n**Goes to:** Filled with methane; Worn out and scrapped.",
+      "id": "cylinder-empty",
+      "image": null,
+      "name": "Empty cylinders",
+      "order": 3,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Plastics Works](wiki:plastics-works)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Gas Filling Plant](wiki:gas-filling-plant)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "Back from the heaters, waiting for methane. Worn ones are scrapped."
+    },
+    {
+      "body": "**Comes from:** Melted.\n\n**Goes to:** Drunk and grown with.",
+      "id": "water",
+      "image": null,
+      "name": "Water barrels",
+      "order": 4,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Melter](wiki:melter)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Algae tanks](wiki:algae-tank), [Canteen](wiki:canteen)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Water Store](wiki:water-store)"
+        }
+      ],
+      "summary": "Melted ice. Freezes back if left cold."
+    },
+    {
+      "body": "**Comes from:** Grown in the algae tanks.\n\n**Goes to:** Served at the canteen.",
+      "id": "paste",
+      "image": null,
+      "name": "Patriotic Ration",
+      "order": 5,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Algae tanks](wiki:algae-tank)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Canteen](wiki:canteen)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "Algae paste, served at the canteen."
+    },
+    {
+      "body": "**Comes from:** Raked.\n\n**Goes to:** Pressed into plastic.",
+      "id": "tholin",
+      "image": null,
+      "name": "Tholin",
+      "order": 6,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Tholin Rake](wiki:tholin-rake)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Plastics Works](wiki:plastics-works)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "Red crust, raked for plastic."
+    },
+    {
+      "body": "**Comes from:** Pressed.\n\n**Goes to:** Built with; Pressed into gas cylinders.",
+      "id": "plastic",
+      "image": null,
+      "name": "Plastic panels",
+      "order": 7,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Plastics Works](wiki:plastics-works)"
+        },
+        {
+          "label": "Used by",
+          "value": "[Plastics Works](wiki:plastics-works)"
+        },
+        {
+          "label": "Builds",
+          "value": "[Insulated hut](wiki:hab-dome-heated-insulated), [Hot Heater](wiki:heater-hot), [Plastic tunnel](wiki:tunnel-plastic)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "For upgrades and new cylinders."
+    },
+    {
+      "body": "**Comes from:** Made at the Ice Workshop.\n\n**Goes to:** Built with.",
+      "id": "beam",
+      "image": null,
+      "name": "Ice beams",
+      "order": 8,
+      "section": "resources",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Made by",
+          "value": "[Ice Workshop](wiki:ice-workshop)"
+        },
+        {
+          "label": "Builds",
+          "value": "[Mass Accretor](wiki:mass-accretor), [Observatory](wiki:observatory), [Monument](wiki:monument)"
+        },
+        {
+          "label": "Stored in",
+          "value": "[Depot](wiki:depot), [Big Depot](wiki:depot-large)"
+        }
+      ],
+      "summary": "Three ice blocks fused, for big buildings."
+    },
+    {
+      "body": "It leaves when its bay is loaded, or after a wait with something aboard, and takes the gas for the whole round trip from its home garage before it sets off. Routes are how a branch settlement gets its gas, ice and goods.\n\n**Related:** [State Garage](wiki:state-garage), [Big State Garage](wiki:state-garage-big)",
+      "id": "convoy",
+      "image": "convoy.png",
+      "name": "Convoy",
+      "order": 0,
+      "section": "vehicles",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Home",
+          "value": "[State Garage](wiki:state-garage)"
+        },
+        {
+          "label": "Load",
+          "value": "20 blocks, or 10 gas cylinders (30 blocks from a Big State Garage)"
+        },
+        {
+          "label": "Gas",
+          "value": "2 cylinders per 100 cells of route, there and back, from its garage"
+        },
+        {
+          "label": "Leaves",
+          "value": "when loaded, or 2 hours after the first block went aboard"
+        }
+      ],
+      "summary": "A State convoy runs between two State Garages in different settlements."
+    },
+    {
+      "body": "Passengers step off only into free beds, so build homes ahead of arrivals. Once heat is paid it also brings a few empty gas cylinders while the colony is short of them.\n\n**Related:** [Space Border (I.C.E.)](wiki:astroport)",
+      "id": "shuttle",
+      "image": "shuttle.png",
+      "name": "Shuttle",
+      "order": 0,
+      "section": "vehicles",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Home",
+          "value": "[Space Border (I.C.E.)](wiki:astroport)"
+        },
+        {
+          "label": "Lands every",
+          "value": "2 hours"
+        },
+        {
+          "label": "Passengers",
+          "value": "3 a flight (about 60% Kuipers)"
+        },
+        {
+          "label": "Brings",
+          "value": "the ice bought from the Belt; once heat is paid, 2 empty gas cylinders"
+        }
+      ],
+      "summary": "Lands on the Space Border every couple of hours with a few new colonists, mostly Kuipers, and the ice bought from the Belt since the last flight."
+    },
+    {
+      "body": "It moves colonists from one settlement to another: riders warm up on the way and belong to the far settlement when they get off.\n\n**Related:** [Snow Bus Depot](wiki:bus-depot)",
+      "id": "snow-bus",
+      "image": "snow_bus.png",
+      "name": "Snow bus",
+      "order": 0,
+      "section": "vehicles",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Home",
+          "value": "[Snow Bus Depot](wiki:bus-depot)"
+        },
+        {
+          "label": "Seats",
+          "value": "8"
+        }
+      ],
+      "summary": "A heated bus between two Snow Bus Depots."
+    },
+    {
+      "body": "*\"Real Plutonians are warm on the inside.\"*",
+      "effects": "- **Obey:** Heaters off 4 h; only Hab domes warm. +9 loyalty.\n- **Obey on paper:** Report them off. They keep running. +1 lie.\n- **Refuse:** Keep them on. -22 loyalty.",
+      "id": "decree-heaters-off",
+      "image": null,
+      "name": "Switch off the heaters",
+      "order": 1,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Heater](wiki:heater)"
+        }
+      ],
+      "summary": "The cold is a Confederation hoax to sell heaters. All heaters off until the hoax is over."
+    },
+    {
+      "body": "*\"Tariffs pay for themselves. Through you.\"*\n\nA tariff of 100%, then another 100%, on Belt ice. The Belt will pay. Until then, the Ministry depot pays.",
+      "effects": "- **Obey:** No imports 4 h; pay ice (0.15 a colonist, at least 3) (shortfall becomes debt). +9 loyalty.\n- **Obey on paper:** Stamp the forms, keep importing. +1 lie.\n- **Refuse:** Point out who pays. -18 loyalty.",
+      "id": "decree-tariffs",
+      "image": null,
+      "name": "Tariffs on all Belt ice",
+      "order": 2,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Space Border (I.C.E.)](wiki:astroport)"
+        }
+      ],
+      "summary": "Tariffs on all ice from the Belt, then more tariffs on top. The Belt will pay; until then, the Ministry's depot does."
+    },
+    {
+      "body": "*\"You'll see it from Pluto. Probably.\"*\n\nA beautiful Wall in orbit, 250 AU around. The Belt will reimburse it, at a date to be announced.",
+      "effects": "- **Obey:** Ship ice (0.3 a colonist, at least 6) (Wall blocks go first; shortfall on credit). +12 loyalty.\n- **Obey on paper:** Report it shipped. +1 lie.\n- **Refuse:** Explain how big a circle at 40 AU is. -22 loyalty.",
+      "id": "decree-wall",
+      "image": null,
+      "name": "Build the Wall",
+      "order": 3,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "A beautiful Wall in orbit, all the way round. The Belt will pay for it, at a date to be announced."
+    },
+    {
+      "body": "*\"We don't need to look. We know.\"*",
+      "effects": "- **Obey:** Observatory shut 4 h (no vote meanwhile). +9 loyalty.\n- **Obey on paper:** Hang a CLOSED sign, leave it open. +1 lie.\n- **Refuse:** Keep it open. -18 loyalty.",
+      "id": "decree-close-observatory",
+      "image": null,
+      "name": "Close the Observatory",
+      "order": 4,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Observatory](wiki:observatory)"
+        }
+      ],
+      "summary": "Telescopes keep finding things bigger than Pluto. This will not continue. Observatory closed for repainting."
+    },
+    {
+      "body": "*\"The nicest clearing in the history of orbits.\"*",
+      "effects": "- **Obey:** 25% of Kuipers expelled; no arrivals 4 h. +15 loyalty.\n- **Obey on paper:** The forms get lost. The Kuipers stay. +1 lie.\n- **Refuse:** Refuse to sign. -30 loyalty.",
+      "id": "decree-clear-neighbourhood",
+      "image": null,
+      "name": "Clear the neighbourhood",
+      "order": 5,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "A planet must clear its neighbourhood. Kuiper residents are reclassified as debris and returned to sender, paperwork included."
+    },
+    {
+      "body": "*\"Biggest crowd ever seen on a dwarf. On a planet!\"*",
+      "effects": "- **Obey:** Plutonians cheer 2 h instead of working. +8 loyalty.\n- **At your posts:** Loudspeakers at every post 1 h: Plutonians work at half speed. +4 loyalty.\n- **Obey on paper:** Report two thousand cheering. +1 lie.\n- **Refuse:** Say the colony is busy. -15 loyalty.",
+      "id": "decree-mandatory-rally",
+      "image": null,
+      "name": "Mandatory rally",
+      "order": 6,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Hostile media misreported the crowd. To correct it, Plutonians rally for the Leader's mass. Attendance counted generously."
+    },
+    {
+      "body": "*\"Lean mass. The best kind of mass.\"*",
+      "effects": "- **Obey:** Lose a Heater and a Hab dome. +12 loyalty.\n- **Obey on paper:** Report the cuts. +1 lie.\n- **Refuse:** Defend the heaters and the beds. -18 loyalty.",
+      "id": "decree-chainsaw",
+      "image": null,
+      "name": "The chainsaw",
+      "order": 7,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Heater](wiki:heater) or [Hab dome](wiki:hab-dome)"
+        }
+      ],
+      "summary": "Budget reviewed with a chainsaw. Luxuries such as warmth and housing are cut."
+    },
+    {
+      "body": "*\"Strong currency. The strongest. Theirs, but strong.\"*",
+      "effects": "- **Obey:** Pay ice (0.3 a colonist, at least 6) (shortfall becomes debt). +12 loyalty.\n- **Borrow it:** ice (0.3 a colonist, at least 6) of debt; imports go to creditors. +8 loyalty.\n- **Obey on paper:** Print a reserve; vault stays empty. +1 lie.\n- **Refuse:** Keep the ice-mark. -20 loyalty.",
+      "id": "decree-dollarise",
+      "image": null,
+      "name": "Adopt the Confederation dollar",
+      "order": 8,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Space Border (I.C.E.)](wiki:astroport)"
+        }
+      ],
+      "summary": "Pluto's independence will be paid for in Confederation dollars, lent by the Confederation at a rate to be decided."
+    },
+    {
+      "body": "*\"The coldest people say I'm the warmest.\"*",
+      "effects": "- **Obey:** No new Heaters or Hab domes 6 h. +9 loyalty.\n- **Obey on paper:** Report it cancelled; keep preparing. +1 lie.\n- **Refuse:** Publish the Observatory's forecast. -10 loyalty.",
+      "id": "decree-no-cold-wave",
+      "image": null,
+      "name": "There is no cold wave",
+      "order": 9,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "The temperature is the same as always, which proves there is no wave. Preparing for it is defeatism."
+    },
+    {
+      "body": "*\"Beautiful ice. It loves us back.\"*",
+      "effects": "- **Obey:** 3 h: work +50%, cold +40%. +9 loyalty.\n- **Obey on paper:** Report record tonnage. +1 lie.\n- **Refuse:** Leave the heart where it is. -15 loyalty.",
+      "id": "decree-glacier-rush",
+      "image": null,
+      "name": "Strip-mine the Heart",
+      "order": 10,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "The Heart is the finest ice in the Solar System, just lying there being a heart. From today it is a quarry. Breaks are suspended."
+    },
+    {
+      "body": "*\"I have heard things about you.\"*",
+      "effects": "- **Obey:** No new building orders 1 h. +12 loyalty.\n- **Obey on paper:** Hand in a perfect exam you never sat. +1 paper lie.\n- **Refuse:** Decline: somebody has to run the colony. -18 loyalty.",
+      "id": "decree-civil-exam",
+      "image": null,
+      "name": "The civil servant's exam",
+      "order": 11,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "Reports suggest you can count. You will sit the Patriotic Arithmetic Exam: every answer is the Leader's mass."
+    },
+    {
+      "body": "*\"I drank three. Doctors call me, crying.\"*",
+      "effects": "- **Obey:** ice (0.05 a colonist, at least 2); 2 h colonists ignore the cold (some freeze). +10 loyalty.\n- **Serve it hot:** ice (0.05 a colonist, at least 2), no harm done. +4 loyalty.\n- **Obey on paper:** Report every glass drunk. +1 lie.\n- **Refuse:** The cure for cold is a heater. -18 loyalty.",
+      "id": "decree-miracle-cure",
+      "image": null,
+      "name": "The Miracle Cure",
+      "order": 12,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 40"
+        }
+      ],
+      "summary": "The cure for cold: Patriotic Tonic, meltwater at surface temperature. Science can't explain it, which proves it works."
+    },
+    {
+      "body": "*\"Small, far away, cold. Not like us. Mostly.\"*",
+      "effects": "- **Obey:** Grow a set share of a planet in 3 h. Win +20, lose -15 loyalty.\n- **Obey on paper:** Announce that Pluto won. Nobody tells Eris. +1 paper lie.\n- **Refuse:** Decline: Eris never accepted anyway. -10 loyalty.",
+      "id": "decree-eris-race",
+      "image": null,
+      "name": "Beat Eris by Friday",
+      "order": 13,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 30"
+        }
+      ],
+      "summary": "The Leader bet Eris that Pluto grows faster before Friday. Friday is in three hours. Eris hasn't accepted: Eris is scared."
+    },
+    {
+      "body": "*\"Our scale is the best scale. Bigger numbers.\"*",
+      "effects": "- **Obey:** ice (0.2 a colonist, at least 4): official mass +5% for good. +6 loyalty.\n- **Obey on paper:** Report the figures, skip the scale. +1 lie.\n- **Refuse:** A bigger scale is not a bigger planet. -15 loyalty.",
+      "id": "decree-bigger-scale",
+      "image": null,
+      "name": "Recount Pluto with a bigger scale",
+      "order": 14,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 60"
+        }
+      ],
+      "summary": "The old scale was calibrated by the Confederation. The new patriotic one is bigger: everything weighs more on it."
+    },
+    {
+      "body": "*\"The coldest nations are the greatest nations.\"*\n\nThe Ministry of Rational Burning allocates the gas: 80% Industry, 10% Transport, 10% to what some still call heating homes.",
+      "effects": "- **Obey:** Industry 80%, Transport 10%, homes 10%. +8 loyalty.\n- **Obey on paper:** Report theirs, burn yours. +1 lie; the gap is audit risk.\n- **Refuse:** Publish the colony's own budget. -10 loyalty.",
+      "id": "decree-fuel-budget",
+      "image": null,
+      "name": "The Fuel Budget of National Greatness",
+      "order": 15,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [],
+      "summary": "The Ministry of Rational Burning shares out the gas: most of it to Industry, a sliver to what some still call heating homes."
+    },
+    {
+      "body": "*\"Everybody wants to come here. Nobody leaves.\"*",
+      "effects": "- **Obey:** Nobody leaves for 3 h. +8 loyalty.\n- **Obey on paper:** Announce it, leave the door unlocked. +1 lie.\n- **Refuse:** Let them go. -10 loyalty.",
+      "id": "decree-close-border",
+      "image": null,
+      "name": "Nobody Leaves Paradise",
+      "order": 16,
+      "section": "decrees",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 200"
+        }
+      ],
+      "summary": "Hunger is a foreign concept. To protect colonists from the outside universe, the border is closed."
+    },
+    {
+      "body": "*\"People tell me. The machine tells me.\"*",
+      "effects": "- **Obey:** Figures grow; so does gas use. +8 loyalty.\n- **Obey on paper:** New badge, old machine. +1 lie.\n- **Refuse:** Keep the old model running. -10 loyalty.",
+      "id": "decree-machine-upgrade",
+      "image": null,
+      "name": "The Machine Must Be the Newest",
+      "order": 17,
+      "section": "decrees",
+      "spoiler": true,
+      "stats": [],
+      "summary": "The Confederation's machines think faster. Unacceptable. The new model flatters better and needs only a little more gas."
+    },
+    {
+      "body": "*\"This one will be the most beautiful. I have been told.\"*",
+      "effects": "- **Obey:** 4 h to clean or hide his route (it's on the map). Facade +3, eyesore -5, spotless +10.\n- **Obey on paper:** He tours a model in his office. +1 lie.\n- **Refuse:** The colony is not ready. -15 loyalty.",
+      "id": "decree-leader-visit",
+      "image": null,
+      "name": "The Leader Visits the Colony",
+      "order": 18,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Space Border (I.C.E.)](wiki:astroport)"
+        },
+        {
+          "label": "Not before",
+          "value": "hour 60"
+        }
+      ],
+      "summary": "The Leader tours the colony, Astroport to Ministry. He expects prosperity. What he does not see does not exist."
+    },
+    {
+      "body": "*\"Five years? I did it in five hours.\"*",
+      "effects": "- **Obey:** 5 h, no pause, hit the quota. Met +12, missed -15.\n- **Obey on paper:** Report the plan as already fulfilled. +1 paper lie.\n- **Refuse:** Explain that five years are five years. -10 loyalty.",
+      "id": "decree-five-year-plan",
+      "image": null,
+      "name": "The Five-Year Plan, in Five Hours",
+      "order": 19,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 40"
+        }
+      ],
+      "summary": "Five years is too long. The Five-Year Plan is now done in five hours, without breaks. Failure is sabotage."
+    },
+    {
+      "body": "*\"Nobody does Christmas like me. Faster. Bigger. Mine.\"*\n\nA Plutonian year lasts 248 Earth years. The Leader will not wait that long for his presents: Christmas is today, at four times the speed.",
+      "effects": "- **Obey:** 3 h at x4, no pause, everyone works faster. Then 10% of the stored ice is wrapped for the Leader. +10 loyalty.\n- **Obey on paper:** Report the presents as delivered. +1 lie.\n- **Refuse:** Point out that it isn't December. -8 loyalty.",
+      "id": "decree-christmas-rush",
+      "image": null,
+      "name": "The Christmas Rush",
+      "order": 20,
+      "section": "decrees",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 100"
+        }
+      ],
+      "summary": "A Plutonian year lasts centuries. The Leader won't wait that long for his presents: Christmas is today, at top speed."
+    },
+    {
+      "body": "*\"The best people. Count them. Count them again.\"*",
+      "effects": "- **Obey:** 1 h, all at home. +6 loyalty, -1 per colonist with no bed.\n- **Obey on paper:** Send last year's figures, rounded up. +1 lie.\n- **Refuse:** Count them at work. -8 loyalty.",
+      "id": "decree-census-day",
+      "image": null,
+      "name": "Census Day",
+      "order": 21,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 30"
+        }
+      ],
+      "summary": "Everyone home to be counted. Everything stops. A colonist not at home is not a colonist."
+    },
+    {
+      "body": "*\"Zero unemployment. Look at all those holes.\"*",
+      "effects": "- **Obey:** 6 h of the idle digging holes. +8 loyalty.\n- **Obey on paper:** Report zero unemployment; let them stroll. +1 paper lie.\n- **Refuse:** Let the idle rest. -8 loyalty.",
+      "id": "decree-full-employment",
+      "image": null,
+      "name": "Full Employment",
+      "order": 22,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 20"
+        }
+      ],
+      "summary": "Unemployment is a Confederation lie. The idle dig a hole for the Fatherland, then fill it in."
+    },
+    {
+      "body": "*\"Planets lend. Dwarfs borrow.\"*",
+      "effects": "- **Obey:** ice (0.2 a colonist, at least 5) to Eris; +50% back in 30 h, if Eris pays. +8 loyalty.\n- **Obey on paper:** Announce the purchase and send nothing. +1 paper lie.\n- **Refuse:** Pluto is in debt itself. -12 loyalty.",
+      "id": "decree-buy-eris-debt",
+      "image": null,
+      "name": "Buy Eris's debt",
+      "order": 23,
+      "section": "decrees",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 150"
+        }
+      ],
+      "summary": "Pluto buys Eris's bonds. A creditor is a planet; a debtor is a dwarf."
+    },
+    {
+      "body": "*\"Flat is strong. Look it up. Don't look it up.\"*",
+      "effects": "- **Obey:** +12 loyalty; official mass -3% for good.\n- **Obey on paper:** Print FLAT on round globes. +1 lie.\n- **Refuse:** The vote needs a round planet. -12 loyalty.",
+      "id": "decree-flat-pluto",
+      "image": null,
+      "name": "Pluto Is Flat, by Decree",
+      "order": 24,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 40"
+        }
+      ],
+      "summary": "Round is a foreign shape. Pluto is officially flat: like a medal, like a podium."
+    },
+    {
+      "body": "*\"Flat at home, round abroad. That's diplomacy.\"*",
+      "effects": "- **Obey:** Observatory shut 2 h (no vote). +8 loyalty.\n- **Obey on paper:** One round map, the rest flat. +1 lie.\n- **Refuse:** Keep one shape for everyone. -10 loyalty.",
+      "id": "decree-round-on-maps",
+      "image": null,
+      "name": "Round on the Maps",
+      "order": 25,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Needs",
+          "value": "[Observatory](wiki:observatory)"
+        },
+        {
+          "label": "Not before",
+          "value": "hour 60"
+        }
+      ],
+      "summary": "Pluto is flat at home and round abroad. The Observatory redraws the horizon for each reader."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mechanics",
+      "name": "How Pluto works",
+      "order": 1
+    },
+    {
+      "id": "buildings",
+      "name": "Buildings",
+      "order": 2
+    },
+    {
+      "id": "resources",
+      "name": "Resources",
+      "order": 3
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles",
+      "order": 4
+    },
+    {
+      "id": "decrees",
+      "name": "Decrees",
+      "order": 5
+    }
+  ],
+  "version": "0.5.4"
+}
