@@ -1,0 +1,14 @@
+<script>
+document.querySelectorAll(".hero .video[data-yt]").forEach(function (box) {
+  box.querySelector(".poster").addEventListener("click", function (e) {
+    e.preventDefault();
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.yt + "?autoplay=1&rel=0";
+    f.title = {{ T "trailerTitle" }};
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    box.replaceChildren(f);
+  });
+});
+</script>

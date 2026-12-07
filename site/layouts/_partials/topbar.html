@@ -1,11 +1,12 @@
 {{- $home := cond .IsHome "" "/" -}}
-<nav class="topbar" aria-label="Sections">
+<nav class="topbar" aria-label="{{ T "navLabel" }}">
   <div class="wrap">
     <a class="brand t" href="{{ cond .IsHome "#top" "/" }}">{{ site.Title }}</a>
     <ul>
       {{- range site.Menus.main }}
       <li><a href="{{ if hasPrefix .URL "#" }}{{ $home }}{{ end }}{{ .URL }}"{{ if and (eq .URL "/wiki/") (eq $.Section "wiki") }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
       {{- end }}
+      <li class="lang-li">{{ partial "lang-menu.html" . }}</li>
     </ul>
   </div>
 </nav>

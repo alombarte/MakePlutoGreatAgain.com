@@ -1,0 +1,25 @@
+{{- /* Language dropdown. Each language links to this page in that language,
+or to its home page when the page has no translation (the wiki). */ -}}
+{{- $cur := site.Language.Lang -}}
+<details class="lang-menu">
+  <summary title="{{ T "langLabel" }}"><span class="globe" aria-hidden="true"></span>{{ upper $cur }}<span class="sr">, {{ T "langLabel" }}</span></summary>
+  <ul>
+    {{- range hugo.Sites }}
+    {{- $lang := .Language.Lang }}
+    {{- $href := .Home.RelPermalink }}
+    {{- range $.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $href = .RelPermalink }}{{ end }}{{ end }}
+    <li><a href="{{ $href }}" hreflang="{{ $lang }}" lang="{{ $lang }}" data-lang="{{ $lang }}"{{ if eq $lang $cur }} aria-current="true"{{ end }}>{{ .Language.Label }}</a></li>
+    {{- end }}
+  </ul>
+</details>
+<script>
+document.querySelectorAll(".lang-menu a").forEach(function (a) {
+  a.addEventListener("click", function () { try { localStorage.setItem("lang", a.dataset.lang); } catch (e) {} });
+});
+document.addEventListener("click", function (e) {
+  document.querySelectorAll(".lang-menu[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape") document.querySelectorAll(".lang-menu[open]").forEach(function (d) { d.open = false; d.querySelector("summary").focus(); });
+});
+</script>

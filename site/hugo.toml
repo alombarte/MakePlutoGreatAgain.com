@@ -1,6 +1,6 @@
 baseURL = "https://makeplutogreatagain.com/"
-locale = "en"
 title = "Make Pluto Great Again"
+defaultContentLanguage = "en"
 disableKinds = ["taxonomy", "term", "rss"]
 disableHugoGeneratorInject = true
 
@@ -29,32 +29,71 @@ trailer = "TaB4CzfjysI"
 # entries in other sections are shown like any other (like most game wikis).
 wikiHideSpoilers = ["decrees"]
 
+# The home page is in English (/) and Catalan (/ca/). The wiki is English only.
+[languages.en]
+locale = "en"
+label = "English"
+weight = 1
+[languages.ca]
+locale = "ca"
+label = "Català"
+weight = 2
+
 # Top bar: anchors of the home page. On other pages they point back home.
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "The game"
 url = "#game"
 weight = 10
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "How to play"
 url = "#how"
 weight = 20
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "Screenshots"
 url = "#screenshots"
 weight = 30
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "Download"
 url = "#download"
 weight = 40
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "Wiki"
 url = "/wiki/"
 weight = 45
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "FAQ"
 url = "#faq"
 weight = 50
-[[menus.main]]
+[[languages.en.menus.main]]
 name = "About"
+url = "#about"
+weight = 60
+
+[[languages.ca.menus.main]]
+name = "El joc"
+url = "#game"
+weight = 10
+[[languages.ca.menus.main]]
+name = "Com es juga"
+url = "#how"
+weight = 20
+[[languages.ca.menus.main]]
+name = "Captures"
+url = "#screenshots"
+weight = 30
+[[languages.ca.menus.main]]
+name = "Descàrrega"
+url = "#download"
+weight = 40
+[[languages.ca.menus.main]]
+name = "Wiki"
+url = "/wiki/"
+weight = 45
+[[languages.ca.menus.main]]
+name = "Preguntes"
+url = "#faq"
+weight = 50
+[[languages.ca.menus.main]]
+name = "Qui el fa"
 url = "#about"
 weight = 60

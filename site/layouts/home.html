@@ -175,7 +175,7 @@
           <p class="arch">x86_64</p>
           <ol>
             <li>Extract and run it:
-              <pre><code>tar xzf MakePlutoGreatAgain-*-linux.tar.gz
+              <pre><code>tar xzf MakePlutoGreatAgain-linux.tar.gz
 chmod +x MakePlutoGreatAgain.x86_64
 ./MakePlutoGreatAgain.x86_64</code></pre></li>
           </ol>
@@ -254,19 +254,6 @@ chmod +x MakePlutoGreatAgain.x86_64
   <div class="band ribbon"><p class="t outlined">Further reading is mandatory</p></div>
 </main>
 {{- with site.Params.trailer }}
-<script>
-document.querySelectorAll(".hero .video[data-yt]").forEach(function (box) {
-  box.querySelector(".poster").addEventListener("click", function (e) {
-    e.preventDefault();
-    var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.yt + "?autoplay=1&rel=0";
-    f.title = "Make Pluto Great Again: official trailer";
-    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-    f.allowFullscreen = true;
-    f.referrerPolicy = "strict-origin-when-cross-origin";
-    box.replaceChildren(f);
-  });
-});
-</script>
+{{ partial "trailer-script.html" . }}
 {{- end }}
 {{ end }}

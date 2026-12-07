@@ -1,0 +1,264 @@
+{{ define "main" }}
+{{- /* Catalan home page. Keep it in step with home.html (English). */ -}}
+{{- $v := site.Params.version -}}
+{{- $dl := printf "%s/latest/download/MakePlutoGreatAgain-" site.Params.releases -}}
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-title">
+      <h1><picture><source srcset="/img/logo.webp" type="image/webp"><img src="/img/logo.png" width="900" height="408" alt="Make Pluto Great Again"></picture></h1>
+      <p>Construeix la colònia. Sobreviu als decrets.<br>Torna a ser un planeta.</p>
+      <a class="hero-cta" href="#download"><span class="t">Descarrega</span><small>Versió {{ $v }} · Windows · macOS · Linux</small></a>
+    </div>
+    {{- with site.Params.trailer }}
+    <div class="video" data-yt="{{ . }}">
+      <a class="poster" href="https://www.youtube.com/watch?v={{ . }}" aria-label="Mira el tràiler, d'un minut (es reprodueix des de YouTube)">
+        <picture><source srcset="/img/trailer.webp" type="image/webp"><img src="/img/trailer.jpg" width="1280" height="720" alt="Un fotograma del tràiler: un creuer de turistes ha aterrat a la colònia de Plutó, i una gentada de turistes omple la plaça."></picture>
+        <span class="play" aria-hidden="true"></span>
+        <span class="label">Mira el tràiler <small>1 min</small></span>
+      </a>
+    </div>
+    {{- end }}
+  </div>
+</header>
+
+<div class="pitch ribbon">
+  <div class="wrap">
+    <div class="intro">
+      <h2 class="t outlined kicker">Un joc de construcció de colònies</h2>
+      <blockquote>El 2006, 400 astrònoms van degradar Plutó. Ara el Líder el vol recuperar. Ets l'únic funcionari que sap comptar: mantén en marxa una colònia glaçada, compleix decrets absurds, maquilla les xifres, i mira de no fixar-te en qui fa realment tota la feina.</blockquote>
+      <ul class="tags" aria-label="Gèneres">
+        <li>Simulació de colònies</li><li>Construcció de ciutats</li><li>Gestió</li><li>Logística</li><li>Estratègia</li><li>Sàtira política</li><li>Isomètric</li><li>Un jugador</li>
+      </ul>
+    </div>
+    <div class="side">
+      <a class="stamp" href="#download">
+        <div class="sub">Descarrega</div>
+        <div class="main t">Versió {{ $v }}</div>
+        <div class="os">Windows, Linux i macOS</div>
+      </a>
+      <p class="early">El joc està en desenvolupament. Molt al principi del desenvolupament. Taaaaaaaaaaaant al principi que Plutó encara és un planeta.</p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="rules navy">
+    <div class="wrap">
+      <h2 class="t">Dos de tres no n'hi ha prou</h2>
+      <div class="measure">
+        <p>El 2006, els astrònoms reunits a Praga van votar què fa que un cos sigui un planeta. Havien de votar uns 2.000 astrònoms. La majoria ja havien tornat a casa. Els 400 que es van quedar van decidir per tothom. Tres regles. Plutó en complia dues.</p>
+        <p class="rigged">El Líder ha vist les xifres. Estava amanit.</p>
+      </div>
+      <ol>
+        <li class="panel"><span class="n t">1</span><span class="what t">Orbita al voltant del Sol</span><span class="v">Superada</span></li>
+        <li class="panel"><span class="n t">2</span><span class="what t">És rodó</span><span class="v">Superada</span></li>
+        <li class="panel fail"><span class="n t">3</span><span class="what t">Ha netejat el seu veïnat</span><span class="v">Suspesa</span></li>
+      </ol>
+      <div class="measure">
+        <p>Segles més tard, la Confederació Humana governa el Sistema Solar. Els planetes tenen escó, vot i gel propi. Els nans paguen impostos.</p>
+        <p>El Gran Gravitas, el Líder de Plutó, vol recuperar el títol. Per a ell, "netejar el veïnat" vol dir fer dissabte, i culpa de tot els kuipers, migrants del Cinturó. Són precisament els kuipers els que mantenen viva la colònia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="game" aria-labelledby="game-h">
+    <div class="wrap split">
+      <div>
+        <h2 class="t" id="game-h">Què és el joc</h2>
+        <p>Make Pluto Great Again és un joc de construcció i gestió de colònies per a un jugador, en vista isomètrica, ambientat en un Plutó glaçat.</p>
+        <p>Fas de funcionari del Departament d'Higiene Orbital. No controles ningú directament. Tu col·loques els edificis i la colònia funciona sola: plutonians i kuipers tallen el gel, el porten als magatzems i construeixen tot el que col·loques.</p>
+        <p>Llavors el Líder envia un decret. Els decrets no es redacten pensant en la teva colònia. Tu decideixes què fas amb cadascun, i n'assumeixes les conseqüències.</p>
+        <p class="rigged">Els líders es segueixen. Els funcionaris que discrepen són reassignats. Ningú no ha vist on.</p>
+      </div>
+      <div class="goal panel">
+        <h3 class="t">L'objectiu</h3>
+        <p class="big">Fer que Plutó pesi prou per tornar a ser un planeta.</p>
+        <p>Talla gel i dona'l a l'acumulador de massa, bloc a bloc. L'indicador de planeta compara la massa de Plutó amb la que necessita per netejar el seu veïnat. Arriba-hi i el Tribunal Envejós haurà de tornar a votar.</p>
+        <p class="big">I no deixis morir la colònia.</p>
+        <p>Els plutonians i els kuipers estan fets del mateix Plutó: ossos de gel d'aigua, sang de nitrogen líquid. Els circula entre 63 i 77 kelvin (de −210 a −196 °C). Plutó és a 40 kelvin (−233 °C). A la intempèrie, un colon s'alenteix, després es glaça del tot i, si ningú no l'escalfa, mor. Posa estufes a prop de la feina i iglús a prop de les estufes. Sense llits lliures, no arriba ningú.</p>
+        <p>Al principi, la calefacció la paga el Líder. Després de la primera assemblea del Tribunal Envejós, les estufes cremen gas: rasca gebre de metà, omple bombones i que no parin d'arribar. Una estufa sense gas s'apaga.</p>
+        <p>Perds si:</p>
+        <ul class="lose">
+          <li>la teva lleialtat arriba a zero i et "reassignen" (falsejar la documentació ajuda, fins que t'enxampa una auditoria);</li>
+          <li>la colònia es perd: no queden colons, o no queda Ministeri.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="navy" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 class="t" id="how-h">Com es juga</h2>
+      <ol class="steps">
+        <li class="panel"><h3 class="t">Construeix</h3><p>Col·loca pedreres de gel, magatzems, estufes, iglús i l'acumulador de massa, i després rascadors de metà i una envasadora de gas per quan la calor deixi de ser gratis. Que ningú no passi fred: un colon que es queda al fred mor glaçat.</p></li>
+        <li class="panel"><h3 class="t">Deixa-la anar</h3><p>Els colons agafen les feines pel seu compte. Mira com circula el gel, troba els colls d'ampolla i arregla'ls.</p></li>
+        <li class="panel"><h3 class="t">Gestiona el decret</h3><p>Obeeix i la colònia rep el cop. Falseja la documentació i les xifres se separen. Refusa'l i la teva lleialtat baixa.</p></li>
+        <li class="panel"><h3 class="t">Compleix la quota</h3><p>Cada pocs torns, el Ministeri informa de la massa oficial de Plutó. Si no arribes a la quota del Líder, perds lleialtat. Falsejar la documentació infla la xifra oficial. La real també surt a l'informe.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screenshots" class="screens" aria-labelledby="shots-h">
+    <div class="wrap">
+      <h2 class="t" id="shots-h">Fotografies oficials</h2>
+      <div class="measure"><p>Aprovades pel Ministeri.</p></div>
+      <ul class="shots">
+        <li><figure>
+          <a href="/img/shots/colony.jpg"><picture><source srcset="/img/shots/colony.webp" type="image/webp"><img src="/img/shots/colony.jpg" width="1600" height="900" loading="lazy" alt="Una colònia a Plutó: iglús de gel, estufes, pedreres de gel, el Ministeri amb la seva cúpula i colons amb vestit espacial que porten blocs de gel."></picture></a>
+          <figcaption>Iglús, estufes, pedreres de gel i el Ministeri. Tu col·loques els edificis; els colons porten el gel pel seu compte.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/visit.jpg"><picture><source srcset="/img/shots/visit.webp" type="image/webp"><img src="/img/shots/visit.jpg" width="1600" height="900" loading="lazy" alt="La colònia amb el recorregut del Líder marcat com una catifa vermella i cercles vermells al voltant de les pedreres de gel que veuria."></picture></a>
+          <figcaption>El Líder ve de visita. El seu recorregut surt al mapa, i tot el que no hauria de veure està encerclat en vermell.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/cruise.jpg"><picture><source srcset="/img/shots/cruise.webp" type="image/webp"><img src="/img/shots/cruise.jpg" width="1600" height="900" loading="lazy" alt="Una gentada de turistes amb vestits espacials de colors omple la colònia al voltant d'un creuer aterrat."></picture></a>
+          <figcaption>Aterra un creuer de turistes. Ho fotografien tot, i un turista glaçat vol dir una estrella.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/solar.jpg"><picture><source srcset="/img/shots/solar.webp" type="image/webp"><img src="/img/shots/solar.jpg" width="1600" height="900" loading="lazy" alt="El mapa del Sistema Solar: les òrbites dels planetes amb una insígnia de vot a cada planeta, i la fitxa de Plutó en un pergamí."></picture></a>
+          <figcaption>El mapa del Sistema Solar: com votaria cada planeta sobre Plutó si el Tribunal Envejós es reunís avui.</figcaption>
+        </figure></li>
+        <li><figure>
+          <a href="/img/shots/ledger.jpg"><picture><source srcset="/img/shots/ledger.webp" type="image/webp"><img src="/img/shots/ledger.jpg" width="1600" height="900" loading="lazy" alt="La pestanya del Pla del llibre de comptes: un gràfic de la massa oficial contra la massa real, la carrera del jugador i la llista de comprovació del Tribunal."></picture></a>
+          <figcaption>El llibre de comptes: la massa oficial, la real, i el que comprovarà el Tribunal.</figcaption>
+        </figure></li>
+        <li class="wide"><figure>
+          <a href="/img/shots/decree.jpg"><picture><source srcset="/img/shots/decree.webp" type="image/webp"><img src="/img/shots/decree.jpg" width="1600" height="900" loading="lazy" alt="Una fitxa de decret: el Líder sense rostre en un medalló, el decret The Leader Visits the Colony, i tres botons: Obey, Obey on paper i Refuse. La captura és de la versió anglesa del joc."></picture></a>
+          <figcaption>Arriba un decret. Obeir-lo, falsejar la documentació o refusar-lo: cada resposta té un preu.</figcaption>
+        </figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="features navy">
+    <div class="wrap">
+      <h2 class="t">Uns planetes neixen. El nostre serà reelegit.</h2>
+      <ul>
+        <li class="panel"><h3 class="t">Torna a ser un planeta</h3><p>Fes créixer la massa de Plutó bloc de gel a bloc de gel fins que per fi netegi el veïnat.</p></li>
+        <li class="panel"><h3 class="t">Decrets que trenquen la colònia</h3><p>Obeeix, falseja la documentació o refusa. Cada decisió et costa alguna cosa.</p></li>
+        <li class="panel"><h3 class="t">Maquilla les xifres</h3><p>La massa oficial i la massa real se separen, i cada mentida sobre el paper s'arrisca a una auditoria.</p></li>
+        <li class="panel"><h3 class="t">La calor és un privilegi</h3><p>La calefacció gratuïta del Líder s'acaba a la primera assemblea. A partir d'aleshores, cada estufa crema gas que has de rascar, envasar i racionar.</p></li>
+        <li class="panel"><h3 class="t">Un segon assentament</h3><p>A partir del segon any, un rang nou o una colònia més gran et fan mereixedor del regal del Líder: un assentament nou. Envia combois entre tots dos des del Garatge estatal, cremant gas pel camí.</p></li>
+        <li class="panel"><h3 class="t">Els bocs expiatoris fan la feina</h3><p>Una sàtira de la política del boc expiatori. Les persones a qui el règim culpa són les que mantenen la colònia en peu.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="dl-h">
+    <div class="wrap">
+      <h2 class="t" id="dl-h">Descarrega i instal·la</h2>
+      <div class="measure"><p>Ja ha sortit la versió {{ $v }}, en català i en anglès, amb gana, decrets, Bons patriòtics, creuers de turistes, la Màquina del Líder i un tutorial. Encara és molt aviat, però ja s'hi pot jugar. <a href="#changelog">Què hi ha de nou</a>.</p></div>
+      <div class="platforms">
+        <div class="platform panel">
+          <h3 class="t">Windows</h3>
+          <p class="arch">Windows 10 o posterior, 64 bits</p>
+          <ol>
+            <li>Descomprimeix el fitxer <code>.zip</code>.</li>
+            <li>Executa <code>MakePlutoGreatAgain.exe</code>.</li>
+          </ol>
+          <p class="note">Si Windows diu "Windows ha protegit l'ordinador", fes clic a <b>Més informació</b> i després a <b>Executa igualment</b>.</p>
+          <a class="cta" href="{{ $dl }}windows.zip">Descarrega</a>
+        </div>
+        <div class="platform panel">
+          <h3 class="t">macOS</h3>
+          <p class="arch">Apple Silicon i Intel</p>
+          <ol>
+            <li>Descomprimeix el fitxer i arrossega <b>Make Pluto Great Again</b> a Aplicacions.</li>
+            <li>La primera vegada, macOS dirà que l'aplicació "està malmesa" o que "no es pot obrir". No està malmesa: simplement no està certificada per Apple. Obre el Terminal i executa:
+              <pre><code>xattr -dr com.apple.quarantine "/Applications/Make Pluto Great Again.app"</code></pre></li>
+            <li>Obre-la com sempre.</li>
+          </ol>
+          <a class="cta" href="{{ $dl }}macos.zip">Descarrega</a>
+        </div>
+        <div class="platform panel">
+          <h3 class="t">Linux</h3>
+          <p class="arch">x86_64</p>
+          <ol>
+            <li>Extreu-lo i executa'l:
+              <pre><code>tar xzf MakePlutoGreatAgain-linux.tar.gz
+chmod +x MakePlutoGreatAgain.x86_64
+./MakePlutoGreatAgain.x86_64</code></pre></li>
+          </ol>
+          <a class="cta" href="{{ $dl }}linux.tar.gz">Descarrega</a>
+        </div>
+      </div>
+      <div class="measure after-dl">
+        <p>Requisits: qualsevol ordinador amb OpenGL&nbsp;3.3, que vol dir gairebé qualsevol dels últims deu anys.</p>
+        <p>El joc t'avisa quan surt una versió nova. Per jugar en català, tria Català a la Configuració o al menú principal.</p>
+        <p>També és a <a href="{{ site.Params.itch }}">itch.io</a>, on l'aplicació d'itch l'instal·la i el manté al dia.</p>
+      </div>
+      <div class="measure faq changelog" id="changelog">
+        <h3 class="t">Historial de canvis</h3>
+      {{- range hugo.Data.changelog }}
+      <details>
+        <summary>Versió {{ .version }} <span class="date">{{ .date }}</span></summary>
+        <ul>
+          {{- range (.ca | default .items) }}
+          <li>{{ . }}</li>
+          {{- end }}
+        </ul>
+        {{- if .notes }}
+        <p class="all"><a href="{{ site.Params.releases }}/tag/v{{ .version }}" hreflang="en">Tots els canvis de la versió {{ .version }} (en anglès)</a></p>
+        {{- end }}
+      </details>
+      {{- end }}
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="navy faq" aria-labelledby="faq-h">
+    <div class="wrap"><div class="measure">
+      <h2 class="t" id="faq-h">Preguntes freqüents</h2>
+      <details>
+        <summary>Està acabat?</summary>
+        <p>No. Encara és aviat. Molt aviat. Hi trobaràs errors, coses mig fetes i peces que falten, i m'agradarà que me n'informis.</p>
+      </details>
+      <details>
+        <summary>Per què Windows i macOS m'avisen?</summary>
+        <p>Perquè el joc no està signat amb un certificat de pagament de Microsoft o d'Apple. És normal en els jocs independents petits. Els passos d'aquí dalt et permeten saltar-te l'avís.</p>
+      </details>
+      <details>
+        <summary>Va de polítics reals?</summary>
+        <p>No. És una sàtira de la política del boc expiatori, i tot el que hi surt és inventat: el Líder, els plutonians, els kuipers i cada eslògan. La broma sempre és sobre el règim, mai sobre les persones a qui culpa.</p>
+      </details>
+      <details>
+        <summary>Hi ha combat?</summary>
+        <p>No. Les teves armes són el gel, els formularis i la comptabilitat creativa.</p>
+      </details>
+      <details>
+        <summary>La wiki és en català?</summary>
+        <p>De moment, la <a href="/wiki/" hreflang="en">wiki</a> només és en anglès.</p>
+      </details>
+    </div></div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap split">
+      <div>
+        <h2 class="t" id="about-h">Qui el fa</h2>
+        <p class="big">Aquest és el meu primer joc.</p>
+        <p>He dedicat la meva carrera al programari d'alt rendiment: servidors, passarel·les, backends web. Mai un joc. Avui soc CEO: contractes, finances, persones. Les possibilitats que programi a la feina són entre zero i cap. Aquest joc és la meva via d'escapament, i és un joc de construcció perquè sempre m'han encantat.</p>
+        <p>És un projecte personal, fet en el meu temps lliure amb l'ajuda de la IA, i és la primera vegada que faig servir Godot i Blender.</p>
+      </div>
+      <div class="goal panel">
+        <h3 class="t">Digues-me què en penses</h3>
+        <p>L'opinió dels jugadors és el motiu de tot plegat. Algunes coses que m'agradaria saber:</p>
+        <ul class="lose">
+          <li>Després de llegir aquesta pàgina, queda clar de què va el joc?</li>
+          <li>Et fa venir ganes de jugar-hi? Per què sí o per què no?</li>
+          <li>Què esperes d'un joc de construcció de colònies que aquí no veus?</li>
+          <li>Un cop hi hagis jugat: on t'has encallat, què s'ha fet avorrit, i com ha anat al teu ordinador?</li>
+        </ul>
+        <p><a class="cta" href="{{ site.Params.feedback }}">Envia la teva opinió</a></p>
+        <p>Has trobat un error? <a href="{{ site.Params.issues }}">Obre una incidència a GitHub</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="band ribbon"><p class="t outlined">La lectura complementària és obligatòria</p></div>
+</main>
+{{- with site.Params.trailer }}
+{{ partial "trailer-script.html" . }}
+{{- end }}
+{{ end }}
