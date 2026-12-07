@@ -42,7 +42,7 @@
 .prose strong { color: var(--kit-cream); }
 .prose img.wiki-inline { max-height: 9rem; width: auto; margin: 1.6rem 0 .6rem; }
 .prose .back { margin-top: 2.5rem; font-size: 1rem; }
-.spoiler summary { cursor: pointer; font-weight: 700; color: var(--kit-cream); border: 2px solid var(--red); padding: .7rem 1rem; margin-bottom: 1.2rem; }
+.spoiler > summary { cursor: pointer; font-weight: 700; color: var(--kit-cream); border: 2px solid var(--red); padding: .7rem 1rem; margin-bottom: 1.2rem; }
 .effects { margin-top: 1.5rem; border: 2px solid var(--slate); padding: 0 1rem; }
 .effects summary { cursor: pointer; font-weight: 700; color: var(--gold); padding: .7rem 0; }
 .effects[open] summary { border-bottom: 2px solid var(--slate); margin-bottom: 1rem; }
