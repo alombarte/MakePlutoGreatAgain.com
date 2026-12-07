@@ -1,4 +1,20 @@
 # Newest first. A new release adds an entry at the top.
+- version: "0.6.1"
+  date: "2026-12-06"
+  notes: true
+  items:
+    - "Fixed: a game saved during the tutorial no longer keeps the Leader silent forever."
+    - "The three new decrees have their own music."
+    - "The ledger's cards carry icons."
+- version: "0.6"
+  date: "2026-12-06"
+  notes: true
+  items:
+    - "The game speaks Catalan: pick it in Settings or on the main menu."
+    - "A longer tutorial, now a switch on the new-game screen: it guides you over the posting you pick."
+    - "A Water Store and a Pause switch on every building that consumes: keep the water from freezing and send the ice where you want it."
+    - "Three new decrees: the Leader's film, the Victory Parade and the National Mourning for the Demotion."
+    - "Full screen by default (Alt+Enter), Tab cycles the map views, and Year 2 no longer freezes for want of gas cylinders."
 - version: "0.5.4"
   date: "2026-12-05"
   notes: true

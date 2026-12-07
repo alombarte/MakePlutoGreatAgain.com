@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $v := site.Params.version -}}
-{{- $dl := printf "%s/download/v%s/MakePlutoGreatAgain-v%s-" site.Params.releases $v $v -}}
+{{- $dl := printf "%s/latest/download/MakePlutoGreatAgain-" site.Params.releases -}}
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-title">
@@ -147,7 +147,7 @@
   <section id="download" aria-labelledby="dl-h">
     <div class="wrap">
       <h2 class="t" id="dl-h">Download and install</h2>
-      <div class="measure"><p>Version {{ $v }} is out, with hunger, new decrees, Patriotic Bonds and a credit rating, tourist cruises, the Leader's Machine and a guided start. It's early, but you can play it. <a href="#changelog">What's new</a>.</p></div>
+      <div class="measure"><p>Version {{ $v }} is out, in English and Catalan, with hunger, decrees, Patriotic Bonds, tourist cruises, the Leader's Machine and a tutorial. It's early, but you can play it. <a href="#changelog">What's new</a>.</p></div>
       <div class="platforms">
         <div class="platform panel">
           <h3 class="t">Windows</h3>
