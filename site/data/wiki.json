@@ -188,7 +188,7 @@
       "summary": "Beds for 4, warm inside."
     },
     {
-      "body": "Eight beds and a gas heater of its own. While lit it warms its residents at full speed and also the street around its door. It burns a [gas cylinder](wiki:fuel) like a heater does, so it needs deliveries once heat is paid. Upgrades to the [Insulated hut](wiki:hab-dome-heated-insulated).\n\n**Related:** [Insulated hut](wiki:hab-dome-heated-insulated), [Gas cylinders](wiki:fuel)",
+      "body": "Eight beds and a gas heater of its own. While lit it warms its residents at full speed and also the street within 2 cells of its door. It burns a [gas cylinder](wiki:fuel) like a heater does, so it needs deliveries once heat is paid. Upgrades to the [Insulated hut](wiki:hab-dome-heated-insulated).\n\n**Related:** [Insulated hut](wiki:hab-dome-heated-insulated), [Gas cylinders](wiki:fuel)",
       "category": "Homes & heat",
       "id": "hab-dome-heated",
       "image": "hab_dome_heated.png",
@@ -270,7 +270,7 @@
       "summary": "Beds for 8, half the gas."
     },
     {
-      "body": "An upgrade of the [Heater](wiki:heater), done in place from the inspector. It reaches further than any difficulty's Heater and burns half as much gas again. Worth it where one wide circle saves building two.\n\n**Related:** [Heater](wiki:heater), [Gas cylinders](wiki:fuel)",
+      "body": "An upgrade of the [Heater](wiki:heater), done in place from the inspector. It reaches three cells further than a Heater at the same difficulty, and burns half as much gas again. Worth it where one wide circle saves building two.\n\n**Related:** [Heater](wiki:heater), [Gas cylinders](wiki:fuel)",
       "category": "Homes & heat",
       "id": "heater-hot",
       "image": "heater_hot.png",
@@ -307,7 +307,7 @@
       "summary": "Wider warm circle, more gas."
     },
     {
-      "body": "A tiny heater for the long walk between the colony and a far quarry or scraper. Its small circle does not change with the difficulty, and it burns a quarter of a heater's gas. Put one every so often along a route so nobody freezes halfway.\n\n**Related:** [Gas cylinders](wiki:fuel)",
+      "body": "A tiny heater for the long walk between the colony and a far quarry or scraper. Its small circle, two cells, does not change with the difficulty, and it burns a quarter of a heater's gas. Put one every so often along a route so nobody freezes halfway.\n\n**Related:** [Gas cylinders](wiki:fuel)",
       "category": "Homes & heat",
       "id": "warming-hut",
       "image": "warming_hut.png",
@@ -2360,6 +2360,57 @@
         }
       ],
       "summary": "Pluto is flat at home and round abroad. The Observatory redraws the horizon for each reader."
+    },
+    {
+      "body": "*\"The greatest film ever made. Critics agree, the ones still working.\"*",
+      "effects": "- **Obey:** Half the Plutonians are extras for 2 h. +10 loyalty.\n- **Obey on paper:** Send the trailer and call it the film. +1 lie.\n- **Refuse:** Say the colony is camera-shy. -12 loyalty.",
+      "id": "decree-epic-film",
+      "image": null,
+      "name": "The Epic of the Ninth Planet",
+      "order": 26,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 40"
+        }
+      ],
+      "summary": "The Ministry is filming the true story of Pluto: three hours long, a cast of thousands, the Leader discovers the planet himself. The colony plays the crowd."
+    },
+    {
+      "body": "*\"Tanks would scratch the ice. Shovels are more beautiful.\"*",
+      "effects": "- **Obey:** Everyone marches 1 h, and the confetti costs ice. +12 loyalty.\n- **March to work:** Plutonians march to their posts for 1 h, working at half speed. +5 loyalty.\n- **Obey on paper:** Report the parade, with the confetti still in its boxes. +1 lie.\n- **Refuse:** Say the shovels are busy. -12 loyalty.",
+      "id": "decree-victory-parade",
+      "image": null,
+      "name": "The Victory Parade",
+      "order": 27,
+      "section": "decrees",
+      "spoiler": false,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 80"
+        }
+      ],
+      "summary": "A parade for the victory over the Tribunal, held before the vote to save time. There is no army: the colony marches with its shovels."
+    },
+    {
+      "body": "*\"Nobody has ever been this sad. They tell me it is a record.\"*",
+      "effects": "- **Obey:** 1 h of public weeping, all work stops. +8 loyalty.\n- **Armbands:** Black armbands at every post 1 h: Plutonians work at half speed. +4 loyalty.\n- **Obey on paper:** Report the tears, in litres. +1 lie.\n- **Refuse:** Say the colony has moved on. -15 loyalty.",
+      "id": "decree-demotion-mourning",
+      "image": null,
+      "name": "National Mourning for the Demotion",
+      "order": 28,
+      "section": "decrees",
+      "spoiler": true,
+      "stats": [
+        {
+          "label": "Not before",
+          "value": "hour 120"
+        }
+      ],
+      "summary": "Today Pluto mourns the day the Envious Tribunal called it a dwarf. Grief is compulsory, and it will be counted."
     }
   ],
   "sections": [
@@ -2389,5 +2440,5 @@
       "order": 5
     }
   ],
-  "version": "0.5.4"
+  "version": "0.6"
 }
