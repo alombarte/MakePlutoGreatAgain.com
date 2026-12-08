@@ -8,8 +8,8 @@
     - "A heater that only clips the edge of a quarry no longer melts its ice."
   ca:
     - "Ara la victòria és fer de Plutó un PLANETA: tres votacions del Tribunal guanyades, no només la primera."
-    - "Corregit: els colons ja no es congelen al costat d'un Refugi tèrmic ple, i els que surten d'un assentament surten pel seu Ministeri."
-    - "Una calefacció que només toca la vora d'una pedrera ja no en fon el gel."
+    - "Corregit: els colons ja no es glacen al costat d'un Refugi tèrmic ple, i els que surten d'un assentament surten pel seu Ministeri."
+    - "Una estufa que només toca la vora d'una pedrera ja no en fon el gel."
 - version: "0.6.1"
   date: "2026-12-06"
   notes: true
