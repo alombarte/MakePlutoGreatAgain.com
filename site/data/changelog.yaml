@@ -1,4 +1,21 @@
 # Newest first. A new release adds an entry at the top: `items` in English, `ca` in Catalan.
+- version: "0.7"
+  date: "2026-12-08"
+  notes: true
+  items:
+    - "Heat costs gas from the first hour: the Ministry refills a small daily quota of cylinders, and the first assembly cuts it in half. Make your own gas, and plastic for new cylinders."
+    - "Construction queue: place buildings without the ice; they wait their turn and start as the ice comes."
+    - "Rates: every building says what it uses and makes an hour, and the ledger shows each material's balance. The top bar says how many hours the gas lasts."
+    - "Depots pick what they store, and each material gets a \"keep up to\" cap that pauses its producers."
+    - "Colonists keep to tunnels and heated ground, and no longer freeze at the end of long tunnels. Taller tunnels, and the Temperature view shows the warm network."
+    - "Decrees open full screen and pause again (a setting brings back the side card)."
+  ca:
+    - "La calefacció gasta gas des de la primera hora: el Ministeri reomple cada dia una petita quota de bombones, i la primera assemblea la retalla a la meitat. Fes el teu propi gas, i plàstic per a bombones noves."
+    - "Cua de construcció: col·loca edificis sense el gel; esperen el seu torn i comencen quan arriba el gel."
+    - "Ritmes: cada edifici diu què gasta i què fa en una hora, i el llibre de comptes mostra el saldo de cada material. La barra superior diu quantes hores dura el gas."
+    - "Els magatzems trien què guarden, i cada material té un topall \"mantenir fins a\" que posa en pausa els productors."
+    - "Els colons van pels túnels i per terreny calent, i ja no es glacen al final dels túnels llargs. Túnels més alts, i la vista de temperatura mostra la xarxa calenta."
+    - "Els decrets tornen a obrir-se a pantalla completa i pausen la partida (una opció recupera la targeta lateral)."
 - version: "0.6.2"
   date: "2026-12-07"
   notes: true

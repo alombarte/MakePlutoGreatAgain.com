@@ -16,8 +16,8 @@ home = ["html", "version"]
 # Bump these on each release. version.json (read by the game's update
 # check), the page texts and the download links all come from here.
 [params]
-version = "0.6.2"
-released = "2026-12-07"
+version = "0.7"
+released = "2026-12-08"
 releases = "https://github.com/alombarte/MakePlutoGreatAgain.com/releases"
 itch = "https://makeplutogreatagain.itch.io/download"
 feedback = "https://docs.google.com/forms/d/e/1FAIpQLSdtDzKsuiw-5N3sr-HFBqQ8-F8rZXRBNXWu6WztZDMUTgsB-w/viewform"
