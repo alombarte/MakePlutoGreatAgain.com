@@ -1,4 +1,15 @@
 # Newest first. A new release adds an entry at the top: `items` in English, `ca` in Catalan.
+- version: "0.6.2"
+  date: "2026-12-07"
+  notes: true
+  items:
+    - "Victory is now making Pluto a PLANET: three Tribunal votes passed, not just the first."
+    - "Fixed: colonists no longer freeze beside a crowded Warming Hut, and those leaving a branch leave from its own Ministry."
+    - "A heater that only clips the edge of a quarry no longer melts its ice."
+  ca:
+    - "Ara la victòria és fer de Plutó un PLANETA: tres votacions del Tribunal guanyades, no només la primera."
+    - "Corregit: els colons ja no es congelen al costat d'un Refugi tèrmic ple, i els que surten d'un assentament surten pel seu Ministeri."
+    - "Una calefacció que només toca la vora d'una pedrera ja no en fon el gel."
 - version: "0.6.1"
   date: "2026-12-06"
   notes: true
